@@ -162,10 +162,10 @@
     <div class="filter-box">
       <div class="chip-row" id="kw-filters">
         <button class="chip active" data-kw="ALL">전체</button>
-        <button class="chip" data-kw="지제">지제역</button>
-        <button class="chip" data-kw="동문">동문</button>
-        <button class="chip" data-kw="GTX">GTX·교통</button>
-        <button class="chip" data-kw="분양">분양·시세</button>
+        <button class="chip" data-kw="부동산">부동산</button>
+        <button class="chip" data-kw="아파트">아파트</button>
+        <button class="chip" data-kw="평택">평택</button>
+        <button class="chip" data-kw="시세">시세</button>
       </div>
       <input type="text" id="search-input" class="search-input" placeholder="뉴스 제목 검색…" />
     </div>
@@ -191,10 +191,10 @@
 
     const kwMap = {
       ALL: [],
-      지제: ["지제", "지제역"],
-      동문: ["동문", "디이스트", "맘시티"],
-      GTX: ["gtx", "교통", "철도", "지하철", "노선", "광역"],
-      분양: ["분양", "시세", "매매", "전세", "청약", "집값", "실거래"]
+      부동산: ["부동산", "부동산트렌드", "부동산투자"],
+      아파트: ["아파트", "재건축", "재개발", "서울아파트", "평택아파트시세"],
+      평택: ["평택지역호재", "지제역", "평택개발", "동삭동", "평택신촌지구", "평택수촌지구", "중학교추진위원회", "중학교설립"],
+      시세: ["분양", "시세", "매매", "전세", "청약", "집값", "실거래"]
     };
 
     function parseDateTs(str) {
