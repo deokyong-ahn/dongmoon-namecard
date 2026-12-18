@@ -1,10 +1,26 @@
+오타와 CSS 배치 오류, SNS 썸네일 주소, 연락처 저장 호환성까지 모두 한 번에 잡은 **`card.html` 최종 완성본**입니다.
+
+### 적용된 수정 사항
+
+* **CSS 오타 수정**: `- { ... }` → `* { ... }`로 수정
+* **3×2 버튼 정렬 복구**: `<style>` 안에 잘못 들어가 있던 `<p>` 태그 제거 및 안내 문구를 `</div>` 바로 아래에 깔끔하게 배치
+* **SNS 썸네일 주소 수정**: `deokyung` → **`deokyong`** (`thumb.jpg`)
+* **연락처 저장 호환성 개선**: `./contact.vcf` 파일 직접 연결 방식으로 적용 (불필요한 구버전 `saveContact()` 함수 제거)
+
+### 적용 방법
+
+1. GitHub 저장소(`deokyong-ahn / dongmoon-namecard`)에서 **`card.html`** → 연필 아이콘(Edit) 클릭
+2. 편집창 클릭 후 **`Ctrl + A`** → **`Delete`**
+3. 아래 코드 오른쪽 위 **복사(Copy)** 버튼 클릭 → 편집창에 **`Ctrl + V`** → **`Commit changes...`**
+
+```html
 <!DOCTYPE html>
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>평택지제역 동문잘생긴 공인중개사사무소 · 안덕용 대표</title>
-<!-- Open Graph (카카오톡 · 문자 · SNS 미리보기) -->
+  <!-- Open Graph (카카오톡 · 문자 · SNS 미리보기) -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="평택지제역 동문잘생긴 공인중개사사무소" />
   <meta property="og:title" content="평택지제역 동문잘생긴 공인중개사사무소 · 안덕용 대표" />
@@ -128,10 +144,7 @@
     .deal-sub { font-size: 11px; color: #94a3b8; }
     .deal-price { font-weight: 800; color: #60a5fa; white-space: nowrap; }
 
-    /* 버튼 그리드 */
-    <p style="font-size:11.5px;color:#64748b;text-align:center;margin:-8px 0 14px;">
-  💡 <b>연락처 저장</b> 후 다운로드된 <b>contact.vcf</b> 파일을 누르면 주소록에 바로 추가됩니다.
-</p>
+    /* 버튼 그리드 (3×2 정렬) */
     .btn-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -154,6 +167,15 @@
     .btn:active { transform: scale(0.97); }
     .btn-primary { background: #2563eb; color: #ffffff; border-color: #2563eb; }
     .btn-kakao { background: #fee500; color: #191919; border-color: #fee500; }
+
+    /* 하단 안내 문구 */
+    .contact-guide {
+      font-size: 11.5px;
+      color: #64748b;
+      text-align: center;
+      margin: -6px 0 14px;
+      line-height: 1.4;
+    }
 
     /* 하단 상세 섹션 */
     .panel {
@@ -232,8 +254,7 @@
       </div>
     </div>
 
-    <!-- 액션 버튼 -->
-    <!-- 액션 버튼 -->
+    <!-- 액션 버튼 (3×2) -->
     <div class="btn-grid">
       <a class="btn btn-primary" href="tel:01068365006">전화 상담</a>
       <a class="btn" href="sms:01068365006">문자 보내기</a>
@@ -241,9 +262,9 @@
       <a class="btn" href="https://map.naver.com/p/search/경기도 평택시 신촌2로 21" target="_blank" rel="noopener">찾아오는 길</a>
       <a class="btn" href="./contact.vcf" type="text/vcard">연락처 저장</a>
       <button class="btn" onclick="shareCard()">명함 보내기</button>
-    </div> <!-- ← 반드시 이 닫는 태그 아래에 안내문구를 넣어야 합니다! -->
+    </div>
 
-    <p style="font-size:11.5px;color:#64748b;text-align:center;margin:-8px 0 14px;">
+    <p class="contact-guide">
       💡 <b>연락처 저장</b> 후 다운로드된 <b>contact.vcf</b> 파일을 누르면 주소록에 바로 추가됩니다.
     </p>
 
@@ -339,23 +360,6 @@
       }
     }
 
-    function saveContact() {
-      const vcard = [
-        "BEGIN:VCARD",
-        "VERSION:3.0",
-        "FN:안덕용 (동문잘생긴 공인중개사사무소)",
-        "ORG:평택지제역 동문잘생긴 공인중개사사무소",
-        "TEL;TYPE=CELL:010-6836-5006",
-        "ADR;TYPE=WORK:;;경기도 평택시 신촌2로 21, 102호;;평택시;경기도;KR",
-        "END:VCARD"
-      ].join("\n");
-      const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8;" });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = "안덕용_동문잘생긴부동산.vcf";
-      a.click();
-    }
-
     function shareCard() {
       if (navigator.share) {
         navigator.share({
@@ -373,3 +377,7 @@
   </script>
 </body>
 </html>
+
+```
+
+저장 후 **1분** 뒤 새로고침(`Ctrl + Shift + R`)해 보시면 버튼 6개가 **3×2**로 깔끔하게 정렬되고 안내 문구도 중앙에 예쁘게 들어갑니다!
