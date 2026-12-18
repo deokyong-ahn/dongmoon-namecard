@@ -363,10 +363,10 @@
           ? allDeals
           : allDeals.filter((d) => (d.name || d.apt) === selectedComplex);
 
-      const pyeongs = [
-        "전체",
-        ...new Set(byComplex.map((d) => getPyeongGroup(d.area))),
-      ].sort();
+      const typeNames = [
+        ...new Set(byPyeong.map((d) => `${d.area}㎡`)),
+      ].sort((a, b) => parseFloat(a) - parseFloat(b));
+      const types = ["전체", ...typeNames];
       if (!pyeongs.includes(selectedPyeong)) selectedPyeong = "전체";
       renderChips("pyeongFilter", pyeongs, selectedPyeong, (val) => {
         selectedPyeong = val;
