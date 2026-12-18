@@ -104,12 +104,12 @@ def fetch_news() -> list[dict]:
         return []
 
     query = urllib.parse.quote("평택 지제역 동문디이스트 아파트 부동산")
-    url = f"https://openapi.naver.com/v1/search/news.json?query={query}&display={MAX_NEWS}&sort=date"
+    url = f"https://naverapihub.apigw.ntruss.com/search/v1/news?query={query}&display={MAX_NEWS}&sort=date"
     req = urllib.request.Request(
         url,
         headers={
-            "X-Naver-Client-Id": NAVER_CLIENT_ID,
-            "X-Naver-Client-Secret": NAVER_CLIENT_SECRET,
+           "X-NCP-APIGW-API-KEY-ID": NAVER_CLIENT_ID,
+            "X-NCP-APIGW-API-KEY": NAVER_CLIENT_SECRET,
         },
     )
     with urllib.request.urlopen(req, timeout=15) as resp:
