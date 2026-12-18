@@ -43,7 +43,7 @@ def fetch_molit_month(deal_ymd: str) -> list[dict]:
     if not MOLIT_SERVICE_KEY:
         return []
 
-    base_url = "https://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev"
+    base_url = "https://apis.data.go.kr/1613000/RTMSDataSvcAptTrade/getRTMSDataSvcAptTrade"
     key_param = (
         MOLIT_SERVICE_KEY
         if "%" in MOLIT_SERVICE_KEY
