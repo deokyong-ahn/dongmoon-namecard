@@ -363,10 +363,10 @@
           ? allDeals
           : allDeals.filter((d) => (d.name || d.apt) === selectedComplex);
 
-      const typeNames = [
-        ...new Set(byPyeong.map((d) => `${d.area}㎡`)),
-      ].sort((a, b) => parseFloat(a) - parseFloat(b));
-      const types = ["전체", ...typeNames];
+      const pyeongNames = [
+        ...new Set(byComplex.map((d) => getPyeongGroup(d.area))),
+      ].sort((a, b) => a.localeCompare(b, "ko", { numeric: true }));
+      const pyeongs = ["전체", ...pyeongNames];
       if (!pyeongs.includes(selectedPyeong)) selectedPyeong = "전체";
       renderChips("pyeongFilter", pyeongs, selectedPyeong, (val) => {
         selectedPyeong = val;
@@ -380,10 +380,10 @@
           ? byComplex
           : byComplex.filter((d) => getPyeongGroup(d.area) === selectedPyeong);
 
-      const types = [
-        "전체",
+      const typeNames = [
         ...new Set(byPyeong.map((d) => `${d.area}㎡`)),
-      ].sort();
+      ].sort((a, b) => parseFloat(a) - parseFloat(b));
+      const types = ["전체", ...typeNames];
       if (!types.includes(selectedType)) selectedType = "전체";
       renderChips("typeFilter", types, selectedType, (val) => {
         selectedType = val;
