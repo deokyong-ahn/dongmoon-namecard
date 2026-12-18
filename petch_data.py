@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -7,10 +8,35 @@ from datetime import datetime, timedelta, timezone
 
 KST = timezone(timedelta(hours=9))
 LAWD_CD = os.environ.get("LAWD_CD", "41220")  # 경기도 평택시
-TARGET_DONGS = ["칠원동", "지제동", "세교동", "동삭동"]  # 우선 노출 동
+TARGET_DONGS = ["칠원동", "지제동", "세교동", "동삭동"]
+MONTHS_TO_FETCH = 6  # 최근 6개월 조회 (필요시 3~12로 조절)
+MAX_DEALS = 300      # data.json에 저장할 최대 거래 건수
+MAX_NEWS = 30        # 저장할 최대 뉴스 건수
+
 MOLIT_SERVICE_KEY = os.environ.get("MOLIT_SERVICE_KEY", "").strip()
 NAVER_CLIENT_ID = os.environ.get("NAVER_CLIENT_ID", "").strip()
 NAVER_CLIENT_SECRET = os.environ.get("NAVER_CLIENT_SECRET", "").strip()
+
+
+def get_recent_months(base_dt: datetime, count: int) -> list[str]:
+    months = []
+    y, m = base_dt.year, base_dt.month
+    for _ in range(count):
+        months.append(f"{y}{m:02d}")
+        m -= 1
+        if m == 0:
+            m = 12
+            y -= 1
+    return months
+
+
+def normalize_apt_name(raw_name: str) -> str:
+    name = raw_name.strip()
+    if "동문" in name and ("맘시티" in name or "디이스트" in name):
+        match = re.search(r"([1-5])\s*단지", name)
+        if match:
+            return f"동문디이스트 {match.group(1)}단지"
+    return name
 
 
 def fetch_molit_month(deal_ymd: str) -> list[dict]:
@@ -18,7 +44,6 @@ def fetch_molit_month(deal_ymd: str) -> list[dict]:
         return []
 
     base_url = "https://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev"
-    # 이미 인코딩된 키와 디코딩된 키 모두 대응
     key_param = (
         MOLIT_SERVICE_KEY
         if "%" in MOLIT_SERVICE_KEY
@@ -26,14 +51,19 @@ def fetch_molit_month(deal_ymd: str) -> list[dict]:
     )
     url = (
         f"{base_url}?serviceKey={key_param}"
-        f"&LAWD_CD={LAWD_CD}&DEAL_YMD={deal_ymd}&pageNo=1&numOfRows=500"
+        f"&LAWD_CD={LAWD_CD}&DEAL_YMD={deal_ymd}&pageNo=1&numOfRows=1000"
     )
 
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=20) as resp:
+    with urllib.request.urlopen(req, timeout=25) as resp:
         raw = resp.read().decode("utf-8", errors="ignore")
 
     root = ET.fromstring(raw)
+    result_code = root.findtext(".//resultCode")
+    if result_code and result_code not in ("00", "000"):
+        result_msg = root.findtext(".//resultMsg") or "알 수 없는 API 오류"
+        raise RuntimeError(f"MOLIT API 오류 ({result_code}): {result_msg}")
+
     items = []
     for item in root.findall(".//item"):
         def get_text(tag):
@@ -44,15 +74,15 @@ def fetch_molit_month(deal_ymd: str) -> list[dict]:
         if not price_str.isdigit():
             continue
 
-        cancel_yn = get_text("cdealType")
-        if cancel_yn == "O":  # 해제된 거래 제외
+        if get_text("cdealType") == "O":  # 해제 거래 제외
             continue
 
         year = get_text("dealYear")
         month = get_text("dealMonth").zfill(2)
         day = get_text("dealDay").zfill(2)
         dong = get_text("umdNm")
-        apt = get_text("aptNm")
+        apt_raw = get_text("aptNm")
+        apt = normalize_apt_name(apt_raw)
         area = get_text("excluUseAr")
         floor = get_text("floor")
 
@@ -63,6 +93,7 @@ def fetch_molit_month(deal_ymd: str) -> list[dict]:
             "area": area,
             "floor": floor,
             "price": int(price_str),
+            "is_dongmun": "동문" in apt,
             "is_target": any(t in dong for t in TARGET_DONGS),
         })
     return items
@@ -72,8 +103,8 @@ def fetch_news() -> list[dict]:
     if not (NAVER_CLIENT_ID and NAVER_CLIENT_SECRET):
         return []
 
-    query = urllib.parse.quote("평택 지제역 부동산 아파트")
-    url = f"https://openapi.naver.com/v1/search/news.json?query={query}&display=5&sort=date"
+    query = urllib.parse.quote("평택 지제역 동문디이스트 아파트 부동산")
+    url = f"https://openapi.naver.com/v1/search/news.json?query={query}&display={MAX_NEWS}&sort=date"
     req = urllib.request.Request(
         url,
         headers={
@@ -86,7 +117,13 @@ def fetch_news() -> list[dict]:
 
     news_list = []
     for n in data.get("items", []):
-        title = n.get("title", "").replace("<b>", "").replace("</b>", "").replace("&quot;", '"')
+        title = (
+            n.get("title", "")
+            .replace("<b>", "")
+            .replace("</b>", "")
+            .replace("&quot;", '"')
+            .replace("&amp;", "&")
+        )
         news_list.append({
             "title": title,
             "link": n.get("originallink") or n.get("link"),
@@ -97,21 +134,29 @@ def fetch_news() -> list[dict]:
 
 def main():
     now = datetime.now(KST)
-    this_ym = now.strftime("%Y%m")
-    prev_month = (now.replace(day=1) - timedelta(days=1)).strftime("%Y%m")
+    month_list = get_recent_months(now, MONTHS_TO_FETCH)
 
     deals = []
-    for ym in [this_ym, prev_month]:
+    seen = set()
+    for ym in month_list:
         try:
-            deals.extend(fetch_molit_month(ym))
+            for d in fetch_molit_month(ym):
+                # 중복 방지 키
+                key = (d["date"], d["apt"], d["area"], d["floor"], d["price"])
+                if key not in seen:
+                    seen.add(key)
+                    deals.append(d)
         except Exception as e:
             print(f"[WARN] {ym} 실거래 조회 실패: {e}")
 
-    # 관심 동(칠원/지제 등) 우선 + 최신 날짜순 정렬
-    deals.sort(key=lambda x: (x["is_target"], x["date"], x["price"]), reverse=True)
+    # 동문디이스트 우선 → 관심 동 우선 → 최신순 → 최고가순 정렬
+    deals.sort(
+        key=lambda x: (x["is_dongmun"], x["is_target"], x["date"], x["price"]),
+        reverse=True,
+    )
 
-    # 최근 30일(또는 조회된 전체) 최고가 뽑기
-    target_deals = [d for d in deals if d["is_target"]] or deals
+    dongmun_deals = [d for d in deals if d["is_dongmun"]]
+    target_deals = dongmun_deals or [d for d in deals if d["is_target"]] or deals
     top_deal = max(target_deals, key=lambda x: x["price"]) if target_deals else None
 
     try:
@@ -120,18 +165,23 @@ def main():
         print(f"[WARN] 뉴스 조회 실패: {e}")
         news = []
 
+    oldest_ym = month_list[-1]
+    newest_ym = month_list[0]
     payload = {
         "updated_at": now.strftime("%m.%d %H:%M"),
-        "month_label": f"{prev_month[:4]}.{prev_month[4:]}~{this_ym[4:]} 기준",
+        "month_label": f"{oldest_ym[:4]}.{oldest_ym[4:]}~{newest_ym[4:]} 기준",
         "top_deal": top_deal,
-        "deals": deals[:30],
+        "deals": deals[:MAX_DEALS],
         "news": news,
     }
 
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
-    print(f"data.json 저장 완료 (거래 {len(deals)}건, 뉴스 {len(news)}건)")
+    print(
+        f"data.json 저장 완료 (전체 {len(deals)}건 중 {min(len(deals), MAX_DEALS)}건 저장, "
+        f"동문 {len(dongmun_deals)}건, 뉴스 {len(news)}건)"
+    )
 
 
 if __name__ == "__main__":
