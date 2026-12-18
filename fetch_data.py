@@ -103,7 +103,7 @@ def fetch_news() -> list[dict]:
     if not (NAVER_CLIENT_ID and NAVER_CLIENT_SECRET):
         return []
 
-    query = urllib.parse.quote("평택 지제역 동문디이스트 아파트 부동산")
+    query = urllib.parse.quote("평택 부동산 OR 평택 아파트 OR 지제역 OR 신촌지구 OR 수촌지구")
     url = f"https://naverapihub.apigw.ntruss.com/search/v1/news?query={query}&display={MAX_NEWS}&sort=date"
     req = urllib.request.Request(
         url,
