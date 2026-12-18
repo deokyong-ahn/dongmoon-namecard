@@ -2,13 +2,13 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>평택 부동산 뉴스 · 평택지제역 동문잘생긴 공인중개사사무소</title>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
-      background: #eef2f6;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+      background: #eff4fb;
       color: #0f172a;
       display: flex;
       justify-content: center;
@@ -32,16 +32,19 @@
       border-radius: 999px;
       font-size: 12.5px;
       font-weight: 700;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
     }
-    .page-title { font-size: 17px; font-weight: 800; }
-    .updated { font-size: 11.5px; color: #64748b; }
+    .header-right { text-align: right; }
+    .page-title { font-size: 17px; font-weight: 800; color: #0f172a; }
+    .updated { font-size: 11px; color: #64748b; }
 
     .filter-box {
       background: #ffffff;
       border: 1px solid #e2e8f0;
-      border-radius: 16px;
-      padding: 12px;
+      border-radius: 18px;
+      padding: 14px;
       margin-bottom: 12px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
     }
     .chip-row {
       display: flex;
@@ -58,6 +61,7 @@
       font-size: 12px;
       font-weight: 600;
       cursor: pointer;
+      transition: all 0.15s ease;
     }
     .chip.active {
       background: #0f172a;
@@ -68,9 +72,24 @@
       width: 100%;
       border: 1px solid #cbd5e1;
       border-radius: 10px;
-      padding: 9px 11px;
+      padding: 10px 12px;
       font-size: 13px;
       background: #f8fafc;
+      outline: none;
+    }
+    .search-input:focus {
+      border-color: #2563eb;
+      background: #ffffff;
+    }
+
+    .list-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: #64748b;
+      padding: 0 4px 8px;
+      font-weight: 600;
     }
 
     .news-card {
@@ -79,13 +98,31 @@
       color: #0f172a;
       background: #ffffff;
       border: 1px solid #e2e8f0;
-      border-radius: 14px;
-      padding: 14px;
+      border-radius: 16px;
+      padding: 14px 15px;
       margin-bottom: 10px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
       transition: transform 0.1s ease;
     }
-    .news-card:active { transform: scale(0.99); }
-    .news-title { font-size: 14.5px; font-weight: 700; line-height: 1.4; margin-bottom: 6px; }
+    .news-card:active { transform: scale(0.985); }
+    .news-title-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+    .new-badge {
+      flex-shrink: 0;
+      font-size: 10px;
+      font-weight: 800;
+      color: #e11d48;
+      background: #fff1f2;
+      border: 1px solid #ffe4e6;
+      padding: 2px 6px;
+      border-radius: 6px;
+      margin-top: 2px;
+    }
+    .news-title { font-size: 14.5px; font-weight: 700; line-height: 1.42; color: #0f172a; }
     .news-footer {
       display: flex;
       justify-content: space-between;
@@ -97,11 +134,18 @@
     .empty {
       background: #ffffff;
       border: 1px solid #e2e8f0;
-      border-radius: 14px;
+      border-radius: 16px;
       text-align: center;
-      padding: 28px 10px;
+      padding: 32px 12px;
       color: #64748b;
       font-size: 13px;
+    }
+    .footer-note {
+      text-align: center;
+      font-size: 11px;
+      color: #94a3b8;
+      margin-top: 14px;
+      line-height: 1.6;
     }
   </style>
 </head>
@@ -109,8 +153,10 @@
   <div class="wrap">
     <div class="header">
       <a class="back-btn" href="./card.html">← 명함으로</a>
-      <div class="page-title">평택 부동산 뉴스</div>
-      <div class="updated" id="updated-at">불러오는 중…</div>
+      <div class="header-right">
+        <div class="page-title">평택 부동산 뉴스</div>
+        <div class="updated" id="updated-at">불러오는 중…</div>
+      </div>
     </div>
 
     <div class="filter-box">
@@ -124,8 +170,18 @@
       <input type="text" id="search-input" class="search-input" placeholder="뉴스 제목 검색…" />
     </div>
 
+    <div class="list-meta">
+      <span id="news-count">총 0건</span>
+      <span>최신순 정렬</span>
+    </div>
+
     <div id="news-list">
       <div class="empty">뉴스 데이터를 불러오는 중입니다…</div>
+    </div>
+
+    <div class="footer-note">
+      자료 출처: 네이버 뉴스 검색<br />
+      평택지제역 동문잘생긴 공인중개사사무소 · 010-6836-5006
     </div>
   </div>
 
@@ -133,14 +189,41 @@
     let allNews = [];
     let selectedKw = "ALL";
 
+    const kwMap = {
+      ALL: [],
+      지제: ["지제", "지제역"],
+      동문: ["동문", "디이스트", "맘시티"],
+      GTX: ["gtx", "교통", "철도", "지하철", "노선", "광역"],
+      분양: ["분양", "시세", "매매", "전세", "청약", "집값", "실거래"]
+    };
+
+    function parseDateTs(str) {
+      if (!str) return 0;
+      const normalized = String(str).trim().replace(/\./g, "-").replace(" ", "T");
+      const ts = Date.parse(normalized);
+      return isNaN(ts) ? 0 : ts;
+    }
+
+    function isRecent(ts) {
+      if (!ts) return false;
+      const threeDays = 3 * 24 * 60 * 60 * 1000;
+      return Date.now() - ts <= threeDays;
+    }
+
     function render() {
       const q = document.getElementById("search-input").value.trim().toLowerCase();
-      const filtered = allNews.filter(n => {
+      const keywords = kwMap[selectedKw] || [];
+
+      const filtered = allNews.filter((n) => {
         const title = (n.title || "").toLowerCase();
-        if (selectedKw !== "ALL" && !title.includes(selectedKw.toLowerCase())) return false;
+        if (selectedKw !== "ALL" && keywords.length > 0) {
+          if (!keywords.some((k) => title.includes(k))) return false;
+        }
         if (q && !title.includes(q)) return false;
         return true;
       });
+
+      document.getElementById("news-count").textContent = `총 ${filtered.length}건`;
 
       const listEl = document.getElementById("news-list");
       if (filtered.length === 0) {
@@ -148,15 +231,24 @@
         return;
       }
 
-      listEl.innerHTML = filtered.map(n => `
-        <a class="news-card" href="${n.link}" target="_blank" rel="noopener">
-          <div class="news-title">${n.title}</div>
-          <div class="news-footer">
-            <span>${n.pubDate || "최신 기사"}</span>
-            <span class="news-go">원문 보기 ›</span>
-          </div>
-        </a>
-      `).join("");
+      listEl.innerHTML = filtered
+        .map((n) => {
+          const ts = parseDateTs(n.pubDate);
+          const badge = isRecent(ts) ? `<span class="new-badge">NEW</span>` : "";
+          return `
+            <a class="news-card" href="${n.link}" target="_blank" rel="noopener">
+              <div class="news-title-row">
+                ${badge}
+                <div class="news-title">${n.title}</div>
+              </div>
+              <div class="news-footer">
+                <span>${n.pubDate || "최신 기사"}</span>
+                <span class="news-go">원문 보기 ›</span>
+              </div>
+            </a>
+          `;
+        })
+        .join("");
     }
 
     async function init() {
@@ -164,8 +256,14 @@
         const res = await fetch(`./data.json?t=${Date.now()}`);
         if (!res.ok) throw new Error("data.json 없음");
         const data = await res.json();
-        allNews = data.news || [];
-        document.getElementById("updated-at").textContent = data.updated_at ? `갱신 ${data.updated_at}` : "";
+
+        allNews = (data.news || []).slice().sort((a, b) => {
+          return parseDateTs(b.pubDate) - parseDateTs(a.pubDate);
+        });
+
+        document.getElementById("updated-at").textContent = data.updated_at
+          ? `갱신 ${data.updated_at}`
+          : "";
         render();
       } catch (e) {
         document.getElementById("updated-at").textContent = "연동 대기";
@@ -174,9 +272,9 @@
       }
     }
 
-    document.querySelectorAll("#kw-filters .chip").forEach(btn => {
+    document.querySelectorAll("#kw-filters .chip").forEach((btn) => {
       btn.addEventListener("click", () => {
-        document.querySelectorAll("#kw-filters .chip").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll("#kw-filters .chip").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
         selectedKw = btn.dataset.kw;
         render();
