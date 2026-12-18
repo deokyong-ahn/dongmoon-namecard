@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>평택 부동산 뉴스 · 평택지제역 동문잘생긴 공인중개사사무소</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      background: #eef2f6;
+      color: #0f172a;
+      display: flex;
+      justify-content: center;
+      padding: 16px 14px 48px;
+      line-height: 1.45;
+    }
+    .wrap { width: 100%; max-width: 480px; }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .back-btn {
+      text-decoration: none;
+      color: #334155;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+    .page-title { font-size: 17px; font-weight: 800; }
+    .updated { font-size: 11.5px; color: #64748b; }
+
+    .filter-box {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 12px;
+      margin-bottom: 12px;
+    }
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .chip {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      color: #334155;
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .chip.active {
+      background: #0f172a;
+      border-color: #0f172a;
+      color: #ffffff;
+    }
+    .search-input {
+      width: 100%;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 13px;
+      background: #f8fafc;
+    }
+
+    .news-card {
+      display: block;
+      text-decoration: none;
+      color: #0f172a;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 10px;
+      transition: transform 0.1s ease;
+    }
+    .news-card:active { transform: scale(0.99); }
+    .news-title { font-size: 14.5px; font-weight: 700; line-height: 1.4; margin-bottom: 6px; }
+    .news-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11.5px;
+      color: #64748b;
+    }
+    .news-go { color: #2563eb; font-weight: 700; }
+    .empty {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      text-align: center;
+      padding: 28px 10px;
+      color: #64748b;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <a class="back-btn" href="./card.html">← 명함으로</a>
+      <div class="page-title">평택 부동산 뉴스</div>
+      <div class="updated" id="updated-at">불러오는 중…</div>
+    </div>
+
+    <div class="filter-box">
+      <div class="chip-row" id="kw-filters">
+        <button class="chip active" data-kw="ALL">전체</button>
+        <button class="chip" data-kw="지제">지제역</button>
+        <button class="chip" data-kw="동문">동문</button>
+        <button class="chip" data-kw="GTX">GTX·교통</button>
+        <button class="chip" data-kw="분양">분양·시세</button>
+      </div>
+      <input type="text" id="search-input" class="search-input" placeholder="뉴스 제목 검색…" />
+    </div>
+
+    <div id="news-list">
+      <div class="empty">뉴스 데이터를 불러오는 중입니다…</div>
+    </div>
+  </div>
+
+  <script>
+    let allNews = [];
+    let selectedKw = "ALL";
+
+    function render() {
+      const q = document.getElementById("search-input").value.trim().toLowerCase();
+      const filtered = allNews.filter(n => {
+        const title = (n.title || "").toLowerCase();
+        if (selectedKw !== "ALL" && !title.includes(selectedKw.toLowerCase())) return false;
+        if (q && !title.includes(q)) return false;
+        return true;
+      });
+
+      const listEl = document.getElementById("news-list");
+      if (filtered.length === 0) {
+        listEl.innerHTML = `<div class="empty">조건에 맞는 뉴스가 없습니다.</div>`;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(n => `
+        <a class="news-card" href="${n.link}" target="_blank" rel="noopener">
+          <div class="news-title">${n.title}</div>
+          <div class="news-footer">
+            <span>${n.pubDate || "최신 기사"}</span>
+            <span class="news-go">원문 보기 ›</span>
+          </div>
+        </a>
+      `).join("");
+    }
+
+    async function init() {
+      try {
+        const res = await fetch(`./data.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("data.json 없음");
+        const data = await res.json();
+        allNews = data.news || [];
+        document.getElementById("updated-at").textContent = data.updated_at ? `갱신 ${data.updated_at}` : "";
+        render();
+      } catch (e) {
+        document.getElementById("updated-at").textContent = "연동 대기";
+        document.getElementById("news-list").innerHTML =
+          `<div class="empty">data.json 파일이 생성되면 뉴스가 표시됩니다.</div>`;
+      }
+    }
+
+    document.querySelectorAll("#kw-filters .chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#kw-filters .chip").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        selectedKw = btn.dataset.kw;
+        render();
+      });
+    });
+
+    document.getElementById("search-input").addEventListener("input", render);
+    init();
+  </script>
+</body>
+</html>
