@@ -345,10 +345,11 @@
 
     function updateUI() {
       // 1) 단지 필터
-      const complexes = [
-        "전체",
+      // 1) 단지 필터 ("전체" 맨 앞 고정 + 나머지 가나다·숫자 순 정렬)
+      const complexNames = [
         ...new Set(allDeals.map((d) => d.name || d.apt || "").filter(Boolean)),
-      ].sort();
+      ].sort((a, b) => a.localeCompare(b, "ko", { numeric: true }));
+      const complexes = ["전체", ...complexNames];
       if (!complexes.includes(selectedComplex)) selectedComplex = "전체";
       renderChips("complexFilter", complexes, selectedComplex, (val) => {
         selectedComplex = val;
