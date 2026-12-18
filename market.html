@@ -2,40 +2,118 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>아파트 실거래가 전체 · 평택지제역 동문잘생긴 공인중개사사무소</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>아파트 실거래가 | 평택지제역 동문잘생긴 공인중개사사무소</title>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
-      background: #eef2f6;
-      color: #0f172a;
-      display: flex;
-      justify-content: center;
-      padding: 16px 14px 48px;
-      line-height: 1.45;
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
     }
-    .wrap { width: 100%; max-width: 480px; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+      background: #f1f5f9;
+      color: #0f172a;
+      line-height: 1.45;
+      padding-bottom: 40px;
+    }
+
+    .container {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 14px 14px 28px;
+    }
 
     /* 상단 헤더 */
     .header {
       display: flex;
-      justify-content: space-between;
       align-items: center;
+      justify-content: space-between;
       margin-bottom: 14px;
+      padding: 4px 2px;
     }
+
     .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
       text-decoration: none;
       color: #334155;
+      font-size: 14px;
+      font-weight: 700;
       background: #ffffff;
-      border: 1px solid #e2e8f0;
       padding: 7px 12px;
       border-radius: 999px;
-      font-size: 12.5px;
-      font-weight: 700;
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.06);
     }
-    .page-title { font-size: 17px; font-weight: 800; }
-    .updated { font-size: 11.5px; color: #64748b; }
+
+    .header-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .header-sub {
+      font-size: 11px;
+      color: #64748b;
+      text-align: right;
+    }
+
+    /* 필터 박스 */
+    .filter-box {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 16px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+    }
+
+    .filter-row {
+      margin-bottom: 12px;
+    }
+
+    .filter-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .filter-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #64748b;
+      margin-bottom: 6px;
+    }
+
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .chip {
+      border: 1px solid #e2e8f0;
+      background: #f8fafc;
+      color: #334155;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .chip:active {
+      transform: scale(0.97);
+    }
+
+    .chip.active {
+      background: #2563eb;
+      color: #ffffff;
+      border-color: #2563eb;
+      box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
+    }
 
     /* 요약 카드 */
     .summary-grid {
@@ -44,86 +122,91 @@
       gap: 8px;
       margin-bottom: 12px;
     }
-    .stat-card {
-      background: #0f172a;
-      color: #ffffff;
-      border-radius: 14px;
-      padding: 12px 10px;
-      text-align: center;
-    }
-    .stat-label { font-size: 11px; color: #94a3b8; margin-bottom: 4px; }
-    .stat-value { font-size: 14.5px; font-weight: 800; color: #60a5fa; }
 
-    /* 필터 박스 */
-    .filter-box {
+    .summary-card {
       background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 16px;
-      padding: 14px;
-      margin-bottom: 12px;
+      border-radius: 14px;
+      padding: 12px 8px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
     }
-    .filter-label {
-      font-size: 11.5px;
-      font-weight: 700;
-      color: #64748b;
-      margin-bottom: 6px;
-    }
-    .chip-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 12px;
-    }
-    .chip-row:last-child { margin-bottom: 0; }
-    .chip {
-      border: 1px solid #cbd5e1;
-      background: #f8fafc;
-      color: #334155;
-      padding: 6px 11px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .chip.active {
-      background: #2563eb;
-      border-color: #2563eb;
-      color: #ffffff;
-    }
-    .control-row {
-      display: flex;
-      gap: 8px;
-      margin-top: 10px;
-    }
-    .search-input, .sort-select {
-      border: 1px solid #cbd5e1;
-      border-radius: 10px;
-      padding: 8px 10px;
-      font-size: 13px;
-      background: #f8fafc;
-      color: #0f172a;
-    }
-    .search-input { flex: 1; }
-    .sort-select { width: 116px; }
 
-    /* 리스트 */
+    .summary-card .s-label {
+      font-size: 11px;
+      font-weight: 600;
+      color: #64748b;
+      margin-bottom: 4px;
+    }
+
+    .summary-card .s-val {
+      font-size: 14px;
+      font-weight: 800;
+      color: #0f172a;
+      word-break: keep-all;
+    }
+
+    .summary-card.highlight .s-val {
+      color: #2563eb;
+    }
+
+    /* 리스트 카드 */
     .list-card {
       background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 16px;
-      padding: 6px 14px;
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
     }
-    .deal-row {
+
+    .list-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 12px 0;
-      border-bottom: 1px solid #f1f5f9;
-      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #e2e8f0;
+      margin-bottom: 4px;
     }
-    .deal-row:last-child { border-bottom: none; }
-    .deal-apt { font-size: 14px; font-weight: 800; color: #0f172a; }
-    .deal-meta { font-size: 12px; color: #64748b; margin-top: 2px; }
+
+    .list-header h2 {
+      font-size: 15px;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .list-count {
+      font-size: 12px;
+      font-weight: 600;
+      color: #2563eb;
+    }
+
+    .deal-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 2px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    .deal-item:last-child {
+      border-bottom: none;
+    }
+
+    .deal-left {
+      min-width: 0;
+    }
+
+    .deal-name {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .deal-meta {
+      font-size: 12px;
+      color: #64748b;
+      margin-top: 2px;
+    }
+
     .deal-price {
       font-size: 15px;
       font-weight: 800;
@@ -131,222 +214,249 @@
       white-space: nowrap;
       text-align: right;
     }
-    .deal-pyeong { font-size: 11px; color: #94a3b8; font-weight: 500; text-align: right; }
-    .empty {
+
+    .empty-state {
       text-align: center;
-      padding: 28px 10px;
-      color: #64748b;
-      font-size: 13px;
+      color: #94a3b8;
+      padding: 36px 0;
+      font-size: 13.5px;
     }
 
-    /* 하단 문의 배너 */
-    .cta-bar {
-      margin-top: 14px;
-      display: flex;
-      gap: 8px;
-    }
-    .cta-btn {
-      flex: 1;
+    .footer-note {
       text-align: center;
-      text-decoration: none;
-      padding: 12px;
-      border-radius: 12px;
-      font-size: 13px;
-      font-weight: 800;
+      font-size: 11px;
+      color: #94a3b8;
+      margin-top: 16px;
+      line-height: 1.6;
     }
-    .cta-call { background: #2563eb; color: #ffffff; }
-    .cta-sms { background: #0f172a; color: #ffffff; }
   </style>
 </head>
 <body>
-  <div class="wrap">
+  <div class="container">
+    <!-- 상단 헤더 -->
     <div class="header">
-      <a class="back-btn" href="./card.html">← 명함으로</a>
-      <div class="page-title">아파트 실거래가</div>
-      <div class="updated" id="updated-at">불러오는 중…</div>
-    </div>
-
-    <!-- 요약 통계 -->
-    <div class="summary-grid">
-      <div class="stat-card">
-        <div class="stat-label">조회 거래수</div>
-        <div class="stat-value" id="stat-count">0건</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-label">최고가</div>
-        <div class="stat-value" id="stat-max">-</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-label">평균 거래가</div>
-        <div class="stat-value" id="stat-avg">-</div>
+      <a href="card.html" class="back-btn">← 명함으로</a>
+      <div>
+        <div class="header-title">아파트 실거래가</div>
+        <div class="header-sub" id="updatedAt">불러오는 중...</div>
       </div>
     </div>
 
-    <!-- 단지/평형 필터 -->
+    <!-- 단지 · 평형 · 타입 3단 필터 -->
     <div class="filter-box">
-      <div class="filter-label">단지 선택</div>
-      <div class="chip-row" id="complex-filters">
-        <button class="chip active" data-complex="ALL">전체</button>
-        <button class="chip" data-complex="동문">동문 전체</button>
-        <button class="chip" data-complex="1단지">1단지</button>
-        <button class="chip" data-complex="2단지">2단지</button>
-        <button class="chip" data-complex="3단지">3단지</button>
-        <button class="chip" data-complex="4단지">4단지</button>
-        <button class="chip" data-complex="5단지">5단지</button>
+      <div class="filter-row">
+        <span class="filter-label">단지 선택</span>
+        <div class="chip-group" id="complexFilter"></div>
       </div>
-
-      <div class="filter-label">전용면적 (평형)</div>
-      <div class="chip-row" id="area-filters">
-        <button class="chip active" data-area="ALL">전체</button>
-        <button class="chip" data-area="59">59㎡ (25평)</button>
-        <button class="chip" data-area="72">72㎡ (29평)</button>
-        <button class="chip" data-area="74">74㎡ (30평)</button>
-        <button class="chip" data-area="84">84㎡ (34평)</button>
+      <div class="filter-row">
+        <span class="filter-label">평형 선택</span>
+        <div class="chip-group" id="pyeongFilter"></div>
       </div>
-
-      <div class="control-row">
-        <input type="text" id="search-input" class="search-input" placeholder="단지명·동 이름 검색 (예: 칠원동)" />
-        <select id="sort-select" class="sort-select">
-          <option value="date">최신순</option>
-          <option value="price_desc">최고가순</option>
-          <option value="price_asc">최저가순</option>
-        </select>
+      <div class="filter-row">
+        <span class="filter-label">세부 타입 (전용면적)</span>
+        <div class="chip-group" id="typeFilter"></div>
       </div>
     </div>
 
-    <!-- 거래 목록 -->
-    <div class="list-card" id="deal-list">
-      <div class="empty">실거래 데이터를 불러오는 중입니다…</div>
+    <!-- 요약 카드 -->
+    <div class="summary-grid">
+      <div class="summary-card">
+        <div class="s-label">거래 건수</div>
+        <div class="s-val" id="sumCount">0건</div>
+      </div>
+      <div class="summary-card highlight">
+        <div class="s-label">최고가</div>
+        <div class="s-val" id="sumMax">-</div>
+      </div>
+      <div class="summary-card">
+        <div class="s-label">최저가</div>
+        <div class="s-val" id="sumMin">-</div>
+      </div>
     </div>
 
-    <div class="cta-bar">
-      <a class="cta-btn cta-call" href="tel:01068365006">전화 매물 문의</a>
-      <a class="cta-btn cta-sms" href="sms:01068365006">문자 문의하기</a>
+    <!-- 실거래가 리스트 -->
+    <div class="list-card">
+      <div class="list-header">
+        <h2>실거래 내역</h2>
+        <span class="list-count" id="listCountText">총 0건</span>
+      </div>
+      <div id="dealList">
+        <div class="empty-state">실거래가 데이터를 불러오는 중입니다...</div>
+      </div>
+    </div>
+
+    <div class="footer-note">
+      자료 출처: 국토교통부 실거래가 공개시스템<br />
+      평택지제역 동문잘생긴 공인중개사사무소 · 010-6836-5006
     </div>
   </div>
 
   <script>
     let allDeals = [];
-    let selectedComplex = "ALL";
-    let selectedArea = "ALL";
+    let selectedComplex = "전체";
+    let selectedPyeong = "전체";
+    let selectedType = "전체";
 
-    function formatPrice(manwon) {
-      const n = Number(manwon);
-      if (!n) return "-";
-      const uk = Math.floor(n / 10000);
-      const rest = n % 10000;
+    // 전용면적 -> 평형 그룹 변환
+    function getPyeongGroup(area) {
+      const num = parseFloat(area);
+      if (isNaN(num)) return "기타";
+      if (num < 65) return "59㎡ (25평)";
+      if (num < 80) return "74㎡ (30평)";
+      if (num < 95) return "84㎡ (34평)";
+      return `${Math.floor(num)}㎡`;
+    }
+
+    // 가격 문자열 -> 만원 단위 숫자 변환
+    function parsePriceToMan(priceVal) {
+      if (typeof priceVal === "number") return priceVal;
+      const s = String(priceVal || "").replace(/,/g, "").replace(/\s+/g, "");
+      let total = 0;
+      const ukMatch = s.match(/(\d+)억/);
+      const manMatch = s.match(/억(\d+)/) || s.match(/^(\d+)만?$/);
+      if (ukMatch) total += parseInt(ukMatch[1], 10) * 10000;
+      if (manMatch) total += parseInt(manMatch[1], 10);
+      return total;
+    }
+
+    // 만원 단위 숫자 -> "3억 3,300만" 형식 변환
+    function formatMan(man) {
+      if (!man || man <= 0) return "-";
+      const uk = Math.floor(man / 10000);
+      const rest = man % 10000;
       if (uk > 0 && rest > 0) return `${uk}억 ${rest.toLocaleString()}만`;
       if (uk > 0) return `${uk}억`;
-      return `${n.toLocaleString()}만`;
+      return `${rest.toLocaleString()}만`;
     }
 
-    function matchArea(areaStr, target) {
-      if (target === "ALL") return true;
-      const num = parseFloat(areaStr);
-      if (isNaN(num)) return false;
-      const t = parseFloat(target);
-      return num >= t - 1.5 && num <= t + 2.5;
+    // 칩 버튼 렌더링
+    function renderChips(containerId, items, currentVal, onClick) {
+      const el = document.getElementById(containerId);
+      el.innerHTML = "";
+      items.forEach((item) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "chip" + (item === currentVal ? " active" : "");
+        btn.textContent = item;
+        btn.onclick = () => onClick(item);
+        el.appendChild(btn);
+      });
     }
 
-    function render() {
-      const q = document.getElementById("search-input").value.trim().toLowerCase();
-      const sortBy = document.getElementById("sort-select").value;
-
-      let filtered = allDeals.filter(d => {
-        const apt = (d.apt || "").toLowerCase();
-        const dong = (d.dong || "").toLowerCase();
-
-        if (selectedComplex === "동문" && !apt.includes("동문")) return false;
-        if (selectedComplex !== "ALL" && selectedComplex !== "동문") {
-          if (!(apt.includes("동문") && apt.includes(selectedComplex))) return false;
-        }
-
-        if (!matchArea(d.area, selectedArea)) return false;
-        if (q && !(apt.includes(q) || dong.includes(q))) return false;
-        return true;
+    function updateUI() {
+      // 1) 단지 필터
+      const complexes = [
+        "전체",
+        ...new Set(allDeals.map((d) => d.name || d.apt || "").filter(Boolean)),
+      ].sort();
+      if (!complexes.includes(selectedComplex)) selectedComplex = "전체";
+      renderChips("complexFilter", complexes, selectedComplex, (val) => {
+        selectedComplex = val;
+        selectedType = "전체";
+        updateUI();
       });
 
-      if (sortBy === "date") {
-        filtered.sort((a, b) => (b.date || "").localeCompare(a.date || "") || b.price - a.price);
-      } else if (sortBy === "price_desc") {
-        filtered.sort((a, b) => b.price - a.price);
-      } else if (sortBy === "price_asc") {
-        filtered.sort((a, b) => a.price - b.price);
-      }
+      // 2) 평형 필터 (선택한 단지 기준)
+      const byComplex =
+        selectedComplex === "전체"
+          ? allDeals
+          : allDeals.filter((d) => (d.name || d.apt) === selectedComplex);
 
-      // 통계 갱신
-      document.getElementById("stat-count").textContent = `${filtered.length}건`;
-      if (filtered.length > 0) {
-        const prices = filtered.map(d => Number(d.price)).filter(n => n > 0);
-        const max = Math.max(...prices);
-        const avg = Math.round(prices.reduce((s, v) => s + v, 0) / prices.length);
-        document.getElementById("stat-max").textContent = formatPrice(max);
-        document.getElementById("stat-avg").textContent = formatPrice(avg);
-      } else {
-        document.getElementById("stat-max").textContent = "-";
-        document.getElementById("stat-avg").textContent = "-";
-      }
+      const pyeongs = [
+        "전체",
+        ...new Set(byComplex.map((d) => getPyeongGroup(d.area))),
+      ].sort();
+      if (!pyeongs.includes(selectedPyeong)) selectedPyeong = "전체";
+      renderChips("pyeongFilter", pyeongs, selectedPyeong, (val) => {
+        selectedPyeong = val;
+        selectedType = "전체";
+        updateUI();
+      });
 
-      const listEl = document.getElementById("deal-list");
-      if (filtered.length === 0) {
-        listEl.innerHTML = `<div class="empty">조건에 맞는 최근 실거래 내역이 없습니다.</div>`;
+      // 3) 세부 타입(전용면적) 필터 (선택한 단지 + 평형 기준)
+      const byPyeong =
+        selectedPyeong === "전체"
+          ? byComplex
+          : byComplex.filter((d) => getPyeongGroup(d.area) === selectedPyeong);
+
+      const types = [
+        "전체",
+        ...new Set(byPyeong.map((d) => `${d.area}㎡`)),
+      ].sort();
+      if (!types.includes(selectedType)) selectedType = "전체";
+      renderChips("typeFilter", types, selectedType, (val) => {
+        selectedType = val;
+        updateUI();
+      });
+
+      // 4) 최종 필터링 결과
+      const filtered =
+        selectedType === "전체"
+          ? byPyeong
+          : byPyeong.filter((d) => `${d.area}㎡` === selectedType);
+
+      // 5) 요약 카드 & 건수 표시
+      const countText = `${filtered.length}건`;
+      document.getElementById("sumCount").textContent = countText;
+      document.getElementById("listCountText").textContent = `총 ${countText}`;
+
+      const prices = filtered
+        .map((d) => parsePriceToMan(d.price_str || d.price))
+        .filter((p) => p > 0);
+      document.getElementById("sumMax").textContent = prices.length
+        ? formatMan(Math.max(...prices))
+        : "-";
+      document.getElementById("sumMin").textContent = prices.length
+        ? formatMan(Math.min(...prices))
+        : "-";
+
+      // 6) 거래 내역 리스트 렌더링
+      const listEl = document.getElementById("dealList");
+      if (!filtered.length) {
+        listEl.innerHTML = `<div class="empty-state">해당 조건의 거래 내역이 없습니다.</div>`;
         return;
       }
 
-      listEl.innerHTML = filtered.map(d => {
-        const py = d.area ? `약 ${Math.round(parseFloat(d.area) / 3.3058)}평` : "";
-        return `
-          <div class="deal-row">
-            <div>
-              <div class="deal-apt">${d.apt}</div>
-              <div class="deal-meta">${d.dong} · 전용 ${d.area}㎡ · ${d.floor}층 · ${d.date}</div>
+      listEl.innerHTML = filtered
+        .map((d) => {
+          const name = d.name || d.apt || "";
+          const dong = d.dong ? `${d.dong} · ` : "";
+          const area = d.area ? `전용 ${d.area}㎡` : "";
+          const floor = d.floor ? ` · ${d.floor}층` : "";
+          const date = d.date ? ` · ${d.date}` : "";
+          const price = d.price_str || formatMan(parsePriceToMan(d.price));
+
+          return `
+            <div class="deal-item">
+              <div class="deal-left">
+                <div class="deal-name">${name}</div>
+                <div class="deal-meta">${dong}${area}${floor}${date}</div>
+              </div>
+              <div class="deal-price">${price}</div>
             </div>
-            <div>
-              <div class="deal-price">${formatPrice(d.price)}</div>
-              <div class="deal-pyeong">${py}</div>
-            </div>
-          </div>
-        `;
-      }).join("");
+          `;
+        })
+        .join("");
     }
 
-    async function init() {
-      try {
-        const res = await fetch(`./data.json?t=${Date.now()}`);
-        if (!res.ok) throw new Error("data.json 없음");
-        const data = await res.json();
+    // data.json 불러오기
+    fetch("data.json?t=" + Date.now())
+      .then((res) => res.json())
+      .then((data) => {
         allDeals = data.deals || [];
-        document.getElementById("updated-at").textContent = data.updated_at ? `갱신 ${data.updated_at}` : "";
-        render();
-      } catch (e) {
-        document.getElementById("updated-at").textContent = "연동 대기";
-        document.getElementById("deal-list").innerHTML =
-          `<div class="empty">data.json 파일이 생성되면 실거래가가 표시됩니다.</div>`;
-      }
-    }
-
-    document.querySelectorAll("#complex-filters .chip").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll("#complex-filters .chip").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        selectedComplex = btn.dataset.complex;
-        render();
+        const updatedEl = document.getElementById("updatedAt");
+        if (data.updated_at || data.period) {
+          updatedEl.textContent = `${data.period || data.updated_at} 기준`;
+        } else {
+          updatedEl.textContent = "칠원동 · 지제동";
+        }
+        updateUI();
+      })
+      .catch(() => {
+        document.getElementById("updatedAt").textContent = "로딩 실패";
+        document.getElementById("dealList").innerHTML =
+          `<div class="empty-state">데이터를 불러오지 못했습니다.<br />잠시 후 다시 시도해 주세요.</div>`;
       });
-    });
-
-    document.querySelectorAll("#area-filters .chip").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll("#area-filters .chip").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        selectedArea = btn.dataset.area;
-        render();
-      });
-    });
-
-    document.getElementById("search-input").addEventListener("input", render);
-    document.getElementById("sort-select").addEventListener("change", render);
-
-    init();
   </script>
 </body>
 </html>
