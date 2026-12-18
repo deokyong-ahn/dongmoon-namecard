@@ -1,0 +1,7 @@
+dongmun-card/
+├── card.html
+├── data.json                  (초기 1회 생성 또는 Actions 실행 시 자동 생성)
+├── fetch_data.py
+└── .github/
+    └── workflows/
+        └── update.yml
