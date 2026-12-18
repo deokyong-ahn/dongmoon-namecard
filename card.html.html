@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>평택지제역 동문잘생긴 공인중개사사무소 · 안덕용 대표</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      background: #f3f4f6;
+      color: #111827;
+      display: flex;
+      justify-content: center;
+      padding: 20px 14px 40px;
+    }
+    .wrap { width: 100%; max-width: 420px; }
+
+    /* 플립 카드 */
+    .flip-scene { perspective: 1200px; margin-bottom: 16px; }
+    .flip-card {
+      position: relative;
+      width: 100%;
+      min-height: 260px;
+      transform-style: preserve-3d;
+      transition: transform 0.6s ease;
+      cursor: pointer;
+    }
+    .flip-card.is-flipped { transform: rotateY(180deg); }
+    .card-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      background: #111827;
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+    }
+    .card-back {
+      transform: rotateY(180deg);
+      background: #1e293b;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(239, 68, 68, 0.2);
+      color: #fca5a5;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      width: fit-content;
+    }
+    .title { font-size: 20px; font-weight: 800; margin-top: 8px; }
+    .sub { font-size: 14px; color: #cbd5e1; margin-top: 4px; }
+    .hint { font-size: 12px; color: #94a3b8; text-align: right; }
+
+    /* 버튼 그리드 */
+    .btn-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .btn {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 14px;
+      padding: 14px 8px;
+      text-align: center;
+      text-decoration: none;
+      color: #111827;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-primary { background: #2563eb; color: #fff; border-color: #2563eb; }
+
+    /* 하단 배너 링크 */
+    .link-card {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 10px;
+      text-decoration: none;
+      color: #111827;
+    }
+    .link-card strong { display: block; font-size: 15px; }
+    .link-card span { font-size: 12px; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- 앞/뒷면 플립 카드 -->
+    <div class="flip-scene">
+      <div class="flip-card" id="card" onclick="this.classList.toggle('is-flipped')">
+        <div class="card-face card-front">
+          <div>
+            <div class="badge">LIVE 오늘의 시세</div>
+            <div class="title">평택지제역 동문잘생긴 공인중개사사무소</div>
+            <div class="sub">대표 안덕용 · 동문디이스트 전문</div>
+            <div class="sub">경기도 평택시 신촌2로 21, 102호</div>
+          </div>
+          <div class="hint">눌러서 오늘의 시세 보기 ↻</div>
+        </div>
+
+        <div class="card-face card-back">
+          <div>
+            <div class="badge">최근 30일 신고가</div>
+            <div class="title" id="price-summary">시세 데이터 연동 대기 중</div>
+            <div class="sub" id="news-summary">오늘의 평택 부동산 뉴스가 표시됩니다.</div>
+          </div>
+          <div class="hint">명함 앞면 보기 ↻</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 액션 버튼 -->
+    <div class="btn-grid">
+      <a class="btn btn-primary" href="tel:01068365006">전화 상담</a>
+      <a class="btn" href="sms:01068365006">문자 보내기</a>
+      <a class="btn" href="https://open.kakao.com/" target="_blank">카톡 상담</a>
+      <a class="btn" href="https://map.naver.com/p/search/경기도 평택시 신촌2로 21" target="_blank">찾아오는 길</a>
+      <button class="btn" onclick="saveContact()">연락처 저장</button>
+      <button class="btn" onclick="shareCard()">명함 보내기</button>
+    </div>
+
+    <!-- 하단 메뉴 -->
+    <a class="link-card" href="#market">
+      <div>
+        <strong>아파트 실거래가</strong>
+        <span>매일 새벽 국토부 자료로 갱신</span>
+      </div>
+      <span>›</span>
+    </a>
+    <a class="link-card" href="#news">
+      <div>
+        <strong>부동산 뉴스</strong>
+        <span>평택·동문디이스트 소식</span>
+      </div>
+      <span>›</span>
+    </a>
+  </div>
+
+  <script>
+    function saveContact() {
+      const vcard = [
+        'BEGIN:VCARD',
+        'VERSION:3.0',
+        'FN:안덕용 (동문잘생긴 공인중개사사무소)',
+        'ORG:평택지제역 동문잘생긴 공인중개사사무소',
+        'TEL;TYPE=CELL:010-6836-5006',
+        'ADR;TYPE=WORK:;;경기도 평택시 신촌2로 21, 102호;;;',
+        'END:VCARD'
+      ].join('\n');
+      const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8;' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = '안덕용_동문잘생긴부동산.vcf';
+      a.click();
+    }
+
+    function shareCard() {
+      if (navigator.share) {
+        navigator.share({
+          title: '평택지제역 동문잘생긴 공인중개사사무소',
+          text: '안덕용 대표 모바일 명함입니다.',
+          url: window.location.href
+        });
+      } else {
+        navigator.clipboard.writeText(window.location.href);
+        alert('명함 주소가 복사되었습니다.');
+      }
+    }
+  </script>
+</body>
+</html>
