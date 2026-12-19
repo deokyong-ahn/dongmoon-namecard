@@ -110,12 +110,13 @@ def fetch_news() -> list[dict]:
 
     for kw in keywords:
         query = urllib.parse.quote(kw)
-        url = f"https://openapi.naver.com/v1/search/news.json?query={query}&display=15&start=1&sort=date"
-        req = urllib.request.Request(
+       url = f"https://naverapihub.apigw.ntruss.com/search/v1/news?query={query}&display={MAX_NEWS}&sort=date"
+    req = urllib.request.Request(
             url,
             headers={
-                "X-Naver-Client-Id": NAVER_CLIENT_ID,
-                "X-Naver-Client-Secret": NAVER_CLIENT_SECRET,
+            "X-NCP-APIGW-API-KEY-ID": NAVER_CLIENT_ID,
+            "X-NCP-APIGW-API-KEY": NAVER_CLIENT_SECRET,
+        },
             },
         )
         try:
