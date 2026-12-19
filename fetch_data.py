@@ -131,3 +131,83 @@ def fetch_news() -> list[dict]:
     news_list = []
     seen = set()
     for n in raw_items:
+        title = (
+            n.get("title", "")
+            .replace("<b>", "")
+            .replace("</b>", "")
+            .replace("&quot;", '"')
+            .replace("&amp;", "&")
+            .strip()
+        )
+        link = (n.get("originallink") or n.get("link") or "").strip()
+        if not title or title in seen:
+            continue
+        seen.add(title)
+
+        pub_raw = (n.get("pubDate") or "").strip()
+        pub_str = pub_raw
+        ts = 0
+        if pub_raw:
+            try:
+                dt = parsedate_to_datetime(pub_raw).astimezone(KST)
+                pub_str = dt.strftime("%Y-%m-%d %H:%M")
+                ts = dt.timestamp()
+            except Exception:
+                pass
+
+        news_list.append({
+            "title": title,
+            "link": link,
+            "pubDate": pub_str,
+            "_ts": ts,
+        })
+
+    news_list.sort(key=lambda x: x["_ts"], reverse=True)
+    return [
+        {"title": x["title"], "link": x["link"], "pubDate": x["pubDate"]}
+        for x in news_list[:MAX_NEWS]
+    ]
+
+
+def main():
+    now = datetime.now(KST)
+    month_list = get_recent_months(now, MONTHS_TO_FETCH)
+
+    deals = []
+    seen = set()
+    for ym in month_list:
+        try:
+            for d in fetch_molit_month(ym):
+                key = (d["date"], d["apt"], d["area"], d["floor"], d["price"])
+                if key not in seen:
+                    seen.add(key)
+                    deals.append(d)
+        except Exception as e:
+            print(f"[WARN] {ym} 실거래 조회 실패: {e}")
+
+    deals.sort(
+        key=lambda x: (x["is_dongmun"], x["is_target"], x["date"], x["price"]),
+        reverse=True,
+    )
+
+    dongmun_deals = [d for d in deals if d["is_dongmun"]]
+    target_deals = dongmun_deals or [d for d in deals if d["is_target"]] or deals
+    top_deal = max(target_deals, key=lambda x: x["price"]) if target_deals else None
+
+    try:
+        news = fetch_news()
+    except Exception as e:
+        print(f"[WARN] 뉴스 조회 실패: {e}")
+        news = []
+
+    oldest_ym = month_list[-1]
+    newest_ym = month_list[0]
+    payload = {
+        "updated_at": now.strftime("%m.%d %H:%M"),
+        "month_label": f"{oldest_ym[:4]}.{oldest_ym[4:]}~{newest_ym[4:]} 기준",
+        "top_deal": top_deal,
+        "deals": deals[:MAX_DEALS],
+        "news": news,
+    }
+
+    with open("data.json", "w", encoding="utf-8") as f:
