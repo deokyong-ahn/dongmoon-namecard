@@ -49,7 +49,7 @@
     }
     @media (max-width: 480px) { .grid { grid-template-columns: 1fr; } }
     label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
-    select, input {
+    select {
       width: 100%;
       padding: 10px 12px;
       border: 1px solid var(--border);
@@ -151,18 +151,18 @@
     <section class="filter-box">
       <div class="grid">
         <div>
-          <label for="complexSelect">단지명</label>
-          <select id="complexSelect">
-            <option value="">전체 단지</option>
-          </select>
-        </div>
-        <div>
           <label for="dealTypeSelect">거래유형</label>
           <select id="dealTypeSelect">
             <option value="">전체 (매매/전세/월세)</option>
             <option value="매매">매매</option>
             <option value="전세">전세</option>
             <option value="월세">월세</option>
+          </select>
+        </div>
+        <div>
+          <label for="complexSelect">단지명</label>
+          <select id="complexSelect">
+            <option value="">전체 단지</option>
           </select>
         </div>
         <div>
@@ -176,17 +176,8 @@
           </select>
         </div>
         <div>
-          <label for="priceSelect">희망 금액대 (매매/보증금 기준)</label>
-          <select id="priceSelect">
-            <option value="">전체 금액대</option>
-            <option value="0-20000">2억 이하</option>
-            <option value="20000-25000">2억 ~ 2억 5천</option>
-            <option value="25000-30000">2억 5천 ~ 3억</option>
-            <option value="30000-35000">3억 ~ 3억 5천</option>
-            <option value="35000-40000">3억 5천 ~ 4억</option>
-            <option value="40000-45000">4억 ~ 4억 5천</option>
-            <option value="45000-999999999">4억 5천 이상</option>
-          </select>
+          <label for="priceSelect" id="priceLabel">희망 금액대 (매매가 기준)</label>
+          <select id="priceSelect"></select>
         </div>
       </div>
       <div class="btn-row">
@@ -196,11 +187,16 @@
     </section>
 
     <div class="status-bar">
-      <span id="countText">매물을 불러오는 중...</span>
+      <span id="countText">데이터를 불러오는 중...</span>
       <span id="updateHint"></span>
     </div>
 
-    <div class="list" id="resultList"></div>
+    <div class="list" id="resultList">
+      <div class="empty">
+        원하시는 조건을 선택한 뒤<br/>
+        <strong>[조건으로 매물 검색]</strong> 버튼을 눌러주세요.
+      </div>
+    </div>
   </div>
 
   <script>
@@ -210,23 +206,70 @@
 
     let allListings = [];
 
-    // 다양한 가격 문자열("3억 5천", "3.5억", "35,000", "35000")을 만원 단위 숫자로 변환
+    // 거래유형별 금액대 옵션 (단위: 만원)
+    const PRICE_OPTIONS = {
+      default: {
+        label: "희망 금액대 (매매가 기준)",
+        options: [
+          { value: "", text: "전체 금액대" },
+          { value: "0-20000", text: "2억 이하" },
+          { value: "20000-25000", text: "2억 ~ 2억 5천" },
+          { value: "25000-30000", text: "2억 5천 ~ 3억" },
+          { value: "30000-35000", text: "3억 ~ 3억 5천" },
+          { value: "35000-40000", text: "3억 5천 ~ 4억" },
+          { value: "40000-45000", text: "4억 ~ 4억 5천" },
+          { value: "45000-999999999", text: "4억 5천 이상" },
+        ],
+      },
+      jeonse: {
+        label: "희망 전세금",
+        options: [
+          { value: "", text: "전체 전세금" },
+          { value: "0-19999", text: "2억 미만" },
+          { value: "20000-25000", text: "2억 ~ 2억 5천" },
+          { value: "25000-30000", text: "2억 5천 ~ 3억" },
+          { value: "30000-999999999", text: "3억 이상" },
+        ],
+      },
+      wolse: {
+        label: "희망 보증금 (월세 기준)",
+        options: [
+          { value: "", text: "전체 보증금" },
+          { value: "0-500", text: "500만원 이하" },
+          { value: "500-1000", text: "500만원 ~ 1,000만원" },
+          { value: "1000-2000", text: "1,000만원 ~ 2,000만원" },
+          { value: "2000-5000", text: "2,000만원 ~ 5,000만원" },
+          { value: "5000-999999999", text: "5,000만원 이상" },
+        ],
+      },
+    };
+
+    function updatePriceOptions() {
+      const dealType = document.getElementById("dealTypeSelect").value;
+      const key = dealType === "전세" ? "jeonse" : dealType === "월세" ? "wolse" : "default";
+      const cfg = PRICE_OPTIONS[key];
+
+      document.getElementById("priceLabel").textContent = cfg.label;
+      document.getElementById("priceSelect").innerHTML = cfg.options
+        .map(o => `<option value="${o.value}">${o.text}</option>`)
+        .join("");
+    }
+
     function parsePriceToManwon(raw) {
       if (raw === null || raw === undefined) return NaN;
       const s = String(raw).replace(/,/g, "").replace(/\s+/g, "");
       if (!s) return NaN;
 
-      // 월세 "5000/120" 형태는 보증금 기준 파싱
+      // 월세 "3,000/110" 형태는 보증금(앞부분) 기준 파싱
       const target = s.split("/")[0];
 
       if (target.includes("억")) {
         const parts = target.split("억");
         const eok = parseFloat(parts[0]) || 0;
-        let rest = parts[1] || "";
+        const rest = parts[1] || "";
         let man = 0;
         if (rest.includes("천")) {
-          const c = parseFloat(rest.replace(/[^0-9.]/g, "")) || 0;
-          man = c * 1000;
+          man = (parseFloat(rest.replace(/[^0-9.]/g, "")) || 0) * 1000;
         } else if (rest) {
           man = parseFloat(rest.replace(/[^0-9.]/g, "")) || 0;
         }
@@ -235,12 +278,10 @@
 
       const num = parseFloat(target.replace(/[^0-9.]/g, ""));
       if (isNaN(num)) return NaN;
-      // 100 이하 소수(예: "3.5")는 억 단위로 간주
       if (num > 0 && num < 50 && target.includes(".")) return num * 10000;
       return num;
     }
 
-    // 전용 평형대 추출 ("84A", "84.97㎡", "34평" 등 -> "59" / "74" / "84" / "etc")
     function getAreaGroup(raw) {
       const s = String(raw || "").trim();
       const numMatch = s.match(/(\d+(\.\d+)?)/);
@@ -278,10 +319,18 @@
         unique.map(name => `<option value="${name}">${name}</option>`).join("");
     }
 
+    function showInitialGuide() {
+      document.getElementById("countText").textContent = "조건 선택 후 검색해 주세요";
+      document.getElementById("resultList").innerHTML = `
+        <div class="empty">
+          원하시는 조건을 선택한 뒤<br/>
+          <strong>[조건으로 매물 검색]</strong> 버튼을 눌러주세요.
+        </div>`;
+    }
+
     function renderList(items) {
       const listEl = document.getElementById("resultList");
-      const countEl = document.getElementById("countText");
-      countEl.textContent = `검색 결과 ${items.length}건`;
+      document.getElementById("countText").textContent = `검색 결과 ${items.length}건`;
 
       if (!items.length) {
         listEl.innerHTML = `
@@ -356,8 +405,8 @@
         const data = await res.json();
         allListings = Array.isArray(data) ? data : (data.items || data.listings || []);
         populateComplexOptions(allListings);
-        renderList(allListings);
-        document.getElementById("updateHint").textContent = `전체 공개 매물 ${allListings.length}건`;
+        document.getElementById("updateHint").textContent = `등록 매물 ${allListings.length}건`;
+        showInitialGuide();
       } catch (err) {
         console.error(err);
         document.getElementById("countText").textContent = "매물 불러오기 실패";
@@ -369,15 +418,17 @@
       }
     }
 
+    document.getElementById("dealTypeSelect").addEventListener("change", updatePriceOptions);
     document.getElementById("searchBtn").addEventListener("click", applyFilter);
     document.getElementById("resetBtn").addEventListener("click", () => {
-      document.getElementById("complexSelect").value = "";
       document.getElementById("dealTypeSelect").value = "";
+      document.getElementById("complexSelect").value = "";
       document.getElementById("areaSelect").value = "";
-      document.getElementById("priceSelect").value = "";
-      renderList(allListings);
+      updatePriceOptions();
+      showInitialGuide();
     });
 
+    updatePriceOptions();
     loadListings();
   </script>
 </body>
