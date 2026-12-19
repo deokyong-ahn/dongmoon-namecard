@@ -200,13 +200,12 @@
   </div>
 
   <script>
-    // 본인 Google Apps Script 웹 앱 URL로 교체하세요
+    // 본인 Google Apps Script 웹 앱 URL을 여기에 넣으세요
     const API_URL = "https://script.google.com/macros/s/AKfycbybIDOhT3tSQCOr_i9E-3IWWlKFPjDcVehhWBCH1RY14xQIAhwP0NXZ1Hw289ASFnMf/exec";
     const PHONE = "010-6836-5006";
 
     let allListings = [];
 
-    // 거래유형별 금액대 옵션 (단위: 만원)
     const PRICE_OPTIONS = {
       default: {
         label: "희망 금액대 (매매가 기준)",
@@ -255,17 +254,20 @@
         .join("");
     }
 
+    // "월세 2,000/140", "전세 2억 8,000", "3억 5천", "35000" 모두 만원 단위 숫자로 변환
     function parsePriceToManwon(raw) {
       if (raw === null || raw === undefined) return NaN;
-      const s = String(raw).replace(/,/g, "").replace(/\s+/g, "");
-      if (!s) return NaN;
+      const cleaned = String(raw)
+        .replace(/매매|전세|월세|보증금/g, "")
+        .replace(/,/g, "")
+        .replace(/\s+/g, "");
+      if (!cleaned) return NaN;
 
-      // 월세 "3,000/110" 형태는 보증금(앞부분) 기준 파싱
-      const target = s.split("/")[0];
+      const target = cleaned.split("/")[0];
 
       if (target.includes("억")) {
         const parts = target.split("억");
-        const eok = parseFloat(parts[0]) || 0;
+        const eok = parseFloat(parts[0].replace(/[^0-9.]/g, "")) || 0;
         const rest = parts[1] || "";
         let man = 0;
         if (rest.includes("천")) {
@@ -291,6 +293,19 @@
       if ((val >= 68 && val < 80) || (val >= 27 && val <= 31)) return "74";
       if ((val >= 80 && val < 95) || (val >= 32 && val <= 36)) return "84";
       return "etc";
+    }
+
+    function cleanFloorText(raw) {
+      const s = String(raw || "").trim();
+      if (!s) return "";
+      if (s.includes("GMT") || s.includes("표준시")) {
+        const d = new Date(s);
+        if (!isNaN(d.getTime())) {
+          return `${d.getMonth() + 1}/${d.getDate()}`;
+        }
+        return "";
+      }
+      return s;
     }
 
     function formatPrice(raw) {
@@ -346,12 +361,13 @@
         const dealType = item["거래유형"] || "매매";
         const area = item["평형"] || "";
         const priceDisplay = formatPrice(item["가격"]);
-        const dong = item["동"] || "";
-        const hoFloor = item["호수(층)"] || "";
-        const feature = item["특징"] || "";
+        const dong = String(item["동"] || "").trim();
+        const hoFloor = cleanFloorText(item["호수(층)"]);
+        const feature = String(item["특징"] || "").trim();
 
+        const locText = [dong, hoFloor].filter(Boolean).join(" ") || "-";
         const smsBody = encodeURIComponent(
-          `[매물문의] ${complex} / ${dealType} / ${area} / ${priceDisplay} (${dong} ${hoFloor})`
+          `[매물문의] ${complex} / ${dealType} / ${area} / ${priceDisplay} (${locText})`
         );
 
         return `
@@ -364,7 +380,7 @@
               <div class="price">${priceDisplay}</div>
             </div>
             <div class="meta">
-              평형: <strong>${area || "-"}</strong> · 동/층: <strong>${dong || "-"} ${hoFloor || ""}</strong>
+              평형: <strong>${area || "-"}</strong> · 동/층: <strong>${locText}</strong>
             </div>
             ${feature ? `<div class="feature">${feature}</div>` : ""}
             <a class="contact-btn" href="sms:${PHONE}?body=${smsBody}">이 매물 문자 문의하기</a>
