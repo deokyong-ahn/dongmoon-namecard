@@ -151,18 +151,17 @@
     <section class="filter-box">
       <div class="grid">
         <div>
-          <label for="dealTypeSelect">거래유형</label>
-          <select id="dealTypeSelect">
-            <option value="">전체 (매매/전세/월세)</option>
-            <option value="매매">매매</option>
-            <option value="전세">전세</option>
-            <option value="월세">월세</option>
-          </select>
-        </div>
-        <div>
           <label for="complexSelect">단지명</label>
           <select id="complexSelect">
             <option value="">전체 단지</option>
+          </select>
+        </div>
+        <div>
+          <label for="dealTypeSelect">거래유형</label>
+          <select id="dealTypeSelect">
+            <option value="매매">매매</option>
+            <option value="전세">전세</option>
+            <option value="월세">월세</option>
           </select>
         </div>
         <div>
@@ -254,7 +253,6 @@
         .join("");
     }
 
-    // "월세 2,000/140", "전세 2억 8,000", "3억 5천", "35000" 모두 만원 단위 숫자로 변환
     function parsePriceToManwon(raw) {
       if (raw === null || raw === undefined) return NaN;
       const cleaned = String(raw)
@@ -394,6 +392,11 @@
       const areaVal = document.getElementById("areaSelect").value;
       const priceVal = document.getElementById("priceSelect").value;
 
+      if (!dealTypeVal) {
+        showInitialGuide();
+        return;
+      }
+
       const filtered = allListings.filter(item => {
         const itemComplex = String(item["단지명"] || "").trim();
         const itemDealType = String(item["거래유형"] || "").trim();
@@ -401,7 +404,7 @@
         const itemPrice = parsePriceToManwon(item["가격"]);
 
         if (complexVal && itemComplex !== complexVal) return false;
-        if (dealTypeVal && !itemDealType.includes(dealTypeVal)) return false;
+        if (!itemDealType.includes(dealTypeVal)) return false;
         if (areaVal && itemAreaGroup !== areaVal) return false;
 
         if (priceVal) {
@@ -437,8 +440,8 @@
     document.getElementById("dealTypeSelect").addEventListener("change", updatePriceOptions);
     document.getElementById("searchBtn").addEventListener("click", applyFilter);
     document.getElementById("resetBtn").addEventListener("click", () => {
-      document.getElementById("dealTypeSelect").value = "";
       document.getElementById("complexSelect").value = "";
+      document.getElementById("dealTypeSelect").value = "매매";
       document.getElementById("areaSelect").value = "";
       updatePriceOptions();
       showInitialGuide();
