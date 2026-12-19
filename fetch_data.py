@@ -8,11 +8,11 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
 KST = timezone(timedelta(hours=9))
-LAWD_CD = os.environ.get("LAWD_CD", "41220")  # 경기도 평택시
+LAWD_CD = os.environ.get("LAWD_CD", "41220")
 TARGET_DONGS = ["칠원동", "지제동", "세교동", "동삭동"]
-MONTHS_TO_FETCH = 6  # 최근 6개월 조회 (필요시 3~12로 조절)
-MAX_DEALS = 300      # data.json에 저장할 최대 거래 건수
-MAX_NEWS = 30        # 저장할 최대 뉴스 건수
+MONTHS_TO_FETCH = 6
+MAX_DEALS = 300
+MAX_NEWS = 30
 
 MOLIT_SERVICE_KEY = os.environ.get("MOLIT_SERVICE_KEY", "").strip()
 NAVER_CLIENT_ID = os.environ.get("NAVER_CLIENT_ID", "").strip()
@@ -75,7 +75,7 @@ def fetch_molit_month(deal_ymd: str) -> list[dict]:
         if not price_str.isdigit():
             continue
 
-        if get_text("cdealType") == "O":  # 해제 거래 제외
+        if get_text("cdealType") == "O":
             continue
 
         year = get_text("dealYear")
@@ -211,3 +211,13 @@ def main():
     }
 
     with open("data.json", "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+
+    print(
+        f"data.json 저장 완료 (전체 {len(deals)}건 중 {min(len(deals), MAX_DEALS)}건 저장, "
+        f"동문 {len(dongmun_deals)}건, 뉴스 {len(news)}건)"
+    )
+
+
+if __name__ == "__main__":
+    main()
