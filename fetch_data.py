@@ -101,63 +101,33 @@ def fetch_molit_month(deal_ymd: str) -> list[dict]:
 
 
 def fetch_news() -> list[dict]:
-if not (NAVER_CLIENT_ID and NAVER_CLIENT_SECRET):
-print("[WARN] NAVER_CLIENT_ID 또는 NAVER_CLIENT_SECRET이 비어 있습니다.")
-@@ -64,3 +164,57 @@ def fetch_news() -> list[dict]:
-{"title": x["title"], "link": x["link"], "pubDate": x["pubDate"]}
-for x in news_list[:MAX_NEWS]
-]
+    if not (NAVER_CLIENT_ID and NAVER_CLIENT_SECRET):
+        print("[WARN] NAVER_CLIENT_ID 또는 NAVER_CLIENT_SECRET이 비어 있습니다.")
+        return []
 
+    keywords = ["평택 부동산", "평택 아파트", "지제역", "신촌지구", "수촌지구"]
+    raw_items = []
 
-def main():
-    now = datetime.now(KST)
-    month_list = get_recent_months(now, MONTHS_TO_FETCH)
-
-    deals = []
-    seen = set()
-    for ym in month_list:
+    for kw in keywords:
+        query = urllib.parse.quote(kw)
+        url = (
+            f"https://naverapihub.apigw.ntruss.com/search/v1/news"
+            f"?query={query}&display=15&start=1&sort=date"
+        )
+        req = urllib.request.Request(
+            url,
+            headers={
+                "X-NCP-APIGW-API-KEY-ID": NAVER_CLIENT_ID,
+                "X-NCP-APIGW-API-KEY": NAVER_CLIENT_SECRET,
+            },
+        )
         try:
-            for d in fetch_molit_month(ym):
-                key = (d["date"], d["apt"], d["area"], d["floor"], d["price"])
-                if key not in seen:
-                    seen.add(key)
-                    deals.append(d)
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+                raw_items.extend(data.get("items", []))
         except Exception as e:
-            print(f"[WARN] {ym} 실거래 조회 실패: {e}")
+            print(f"[WARN] '{kw}' 뉴스 조회 실패: {e}")
 
-    deals.sort(
-        key=lambda x: (x["is_dongmun"], x["is_target"], x["date"], x["price"]),
-        reverse=True,
-    )
-
-    dongmun_deals = [d for d in deals if d["is_dongmun"]]
-    target_deals = dongmun_deals or [d for d in deals if d["is_target"]] or deals
-    top_deal = max(target_deals, key=lambda x: x["price"]) if target_deals else None
-
-    try:
-        news = fetch_news()
-    except Exception as e:
-        print(f"[WARN] 뉴스 조회 실패: {e}")
-        news = []
-
-    oldest_ym = month_list[-1]
-    newest_ym = month_list[0]
-    payload = {
-        "updated_at": now.strftime("%m.%d %H:%M"),
-        "month_label": f"{oldest_ym[:4]}.{oldest_ym[4:]}~{newest_ym[4:]} 기준",
-        "top_deal": top_deal,
-        "deals": deals[:MAX_DEALS],
-        "news": news,
-    }
-
-    with open("data.json", "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2)
-
-    print(
-        f"data.json 저장 완료 (전체 {len(deals)}건 중 {min(len(deals), MAX_DEALS)}건 저장, "
-        f"동문 {len(dongmun_deals)}건, 뉴스 {len(news)}건)"
-    )
-
-
-if __name__ == "__main__":
-    main()
+    news_list = []
+    seen = set()
+    for n in raw_items:
