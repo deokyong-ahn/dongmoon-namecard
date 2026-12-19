@@ -1,533 +1,66 @@
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>맞춤 매물 찾기 | 평택지제역 동문잘생긴 공인중개사사무소</title>
-  <style>
-    :root {
-      --bg: #f4f6f9;
-      --card: #ffffff;
-      --primary: #1a4b8c;
-      --primary-dark: #123666;
-      --accent: #0f766e;
-      --text: #1f2937;
-      --muted: #6b7280;
-      --border: #e5e7eb;
-      --danger-bg: #fef2f2;
-      --danger-border: #fecaca;
-      --danger-text: #991b1b;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      padding: 16px;
-      line-height: 1.5;
-    }
-    .wrap { max-width: 720px; margin: 0 auto; }
-    header {
-      background: var(--primary);
-      color: #fff;
-      padding: 20px 18px;
-      border-radius: 14px;
-      margin-bottom: 14px;
-    }
-    header h1 { font-size: 1.25rem; font-weight: 700; }
-    header p { font-size: 0.88rem; opacity: 0.92; margin-top: 4px; }
 
-    .filter-box {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px;
-      margin-bottom: 14px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-    @media (max-width: 480px) { .grid { grid-template-columns: 1fr; } }
-    label {
-      display: block;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--muted);
-      margin-bottom: 4px;
-    }
-    select {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      font-size: 0.95rem;
-      background: #fff;
-      color: var(--text);
-    }
-    .btn-row { display: flex; gap: 8px; margin-top: 12px; }
-    button {
-      flex: 1;
-      padding: 12px;
-      border: none;
-      border-radius: 10px;
-      font-size: 0.95rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .btn-search { background: var(--primary); color: #fff; }
-    .btn-search:hover { background: var(--primary-dark); }
-    .btn-reset { background: #e5e7eb; color: var(--text); flex: 0.4; }
-
-    .status-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.88rem;
-      color: var(--muted);
-      margin: 6px 4px 10px;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .list { display: flex; flex-direction: column; gap: 12px; }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
-    }
-    .card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 8px;
-      margin-bottom: 6px;
-    }
-    .badge {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 999px;
-      background: #e0ecff;
-      color: var(--primary);
-      margin-bottom: 4px;
-    }
-    .badge.jeonse { background: #d1fae5; color: #065f46; }
-    .badge.wolse { background: #fef3c7; color: #92400e; }
-    .complex-title { font-size: 1.05rem; font-weight: 700; }
-    .price { font-size: 1.15rem; font-weight: 800; color: var(--primary); white-space: nowrap; }
-    .meta { font-size: 0.88rem; color: #374151; margin: 6px 0; }
-    .feature {
-      font-size: 0.86rem;
-      color: #4b5563;
-      background: #f9fafb;
-      border-radius: 8px;
-      padding: 8px 10px;
-      margin-top: 6px;
-      word-break: break-word;
-    }
-    .contact-btn {
-      display: block;
-      width: 100%;
-      text-align: center;
-      margin-top: 10px;
-      padding: 10px;
-      background: var(--accent);
-      color: #fff;
-      text-decoration: none;
-      border-radius: 10px;
-      font-size: 0.9rem;
-      font-weight: 700;
-    }
-    .empty {
-      text-align: center;
-      background: var(--card);
-      border: 1px dashed var(--border);
-      border-radius: 14px;
-      padding: 32px 16px;
-      color: var(--muted);
-    }
-    .error-box {
-      background: var(--danger-bg);
-      border: 1px solid var(--danger-border);
-      color: var(--danger-text);
-      border-radius: 14px;
-      padding: 18px 16px;
-      font-size: 0.9rem;
-    }
-    .error-box code {
-      display: block;
-      margin-top: 8px;
-      padding: 8px 10px;
-      background: #fff;
-      border-radius: 8px;
-      color: #111827;
-      font-size: 0.8rem;
-      overflow-x: auto;
-    }
-  </style>
-</head>
-<body>
-  <div class="wrap">
-    <header>
-      <h1>맞춤 매물 찾기</h1>
-      <p>평택지제역 동문잘생긴 공인중개사사무소 · 010-6836-5006</p>
-    </header>
-
-    <section class="filter-box">
-      <div class="grid">
+<section class="filter-box">
+<div class="grid">
         <div>
           <label for="complexSelect">단지명</label>
           <select id="complexSelect">
             <option value="">전체 단지</option>
           </select>
         </div>
+<div>
+<label for="dealTypeSelect">거래유형</label>
+<select id="dealTypeSelect">
+            <option value="">전체 (매매/전세/월세)</option>
+<option value="매매">매매</option>
+<option value="전세">전세</option>
+<option value="월세">월세</option>
+</select>
+</div>
         <div>
-          <label for="dealTypeSelect">거래유형</label>
-          <select id="dealTypeSelect">
-            <option value="매매">매매</option>
-            <option value="전세">전세</option>
-            <option value="월세">월세</option>
+          <label for="complexSelect">단지명</label>
+          <select id="complexSelect">
+            <option value="">전체 단지</option>
           </select>
         </div>
-        <div>
-          <label for="areaSelect">전용 평형대</label>
-          <select id="areaSelect">
-            <option value="">전체 평형</option>
-            <option value="59">59㎡대 (24~25평)</option>
-            <option value="74">74㎡대 (29~30평)</option>
-            <option value="84">84㎡대 (33~34평)</option>
-            <option value="etc">기타/대형</option>
-          </select>
-        </div>
-        <div>
-          <label for="priceSelect" id="priceLabel">희망 금액대 (매매가 기준)</label>
-          <select id="priceSelect"></select>
-        </div>
-      </div>
-      <div class="btn-row">
-        <button type="button" class="btn-search" id="searchBtn">조건으로 매물 검색</button>
-        <button type="button" class="btn-reset" id="resetBtn">초기화</button>
-      </div>
-    </section>
+<div>
+<label for="areaSelect">전용 평형대</label>
+<select id="areaSelect">
+@@ -254,7 +253,6 @@ <h1>맞춤 매물 찾기</h1>
+.join("");
+}
 
-    <div class="status-bar">
-      <span id="countText">데이터를 불러오는 중...</span>
-      <span id="updateHint"></span>
-    </div>
+    // "월세 2,000/140", "전세 2억 8,000", "3억 5천", "35000" 모두 만원 단위 숫자로 변환
+function parsePriceToManwon(raw) {
+if (raw === null || raw === undefined) return NaN;
+const cleaned = String(raw)
+@@ -394,14 +392,19 @@ <h1>맞춤 매물 찾기</h1>
+const areaVal = document.getElementById("areaSelect").value;
+const priceVal = document.getElementById("priceSelect").value;
 
-    <div class="list" id="resultList">
-      <div class="empty">
-        원하시는 조건을 선택한 뒤<br />
-        <strong>[조건으로 매물 검색]</strong> 버튼을 눌러주세요.
-      </div>
-    </div>
-  </div>
-
-  <script>
-    // Google Apps Script 웹 앱(/exec) 주소를 입력하세요.
-    const API_URL = "https://script.google.com/macros/s/AKfycbybIDOhT3tSQCOr_i9E-3IWWlKFPjDcVehhWBCH1RY14xQIAhwP0NXZ1Hw289ASFnMf/exec";
-    const PHONE = "010-6836-5006";
-
-    let allListings = [];
-    let isLoaded = false;
-
-    const PRICE_OPTIONS = {
-      default: {
-        label: "희망 금액대 (매매가 기준)",
-        options: [
-          { value: "", text: "전체 금액대" },
-          { value: "0-20000", text: "2억 이하" },
-          { value: "20000-25000", text: "2억 ~ 2억 5천" },
-          { value: "25000-30000", text: "2억 5천 ~ 3억" },
-          { value: "30000-35000", text: "3억 ~ 3억 5천" },
-          { value: "35000-40000", text: "3억 5천 ~ 4억" },
-          { value: "40000-45000", text: "4억 ~ 4억 5천" },
-          { value: "45000-999999999", text: "4억 5천 이상" }
-        ]
-      },
-      jeonse: {
-        label: "희망 전세금",
-        options: [
-          { value: "", text: "전체 전세금" },
-          { value: "0-19999", text: "2억 미만" },
-          { value: "20000-25000", text: "2억 ~ 2억 5천" },
-          { value: "25000-30000", text: "2억 5천 ~ 3억" },
-          { value: "30000-999999999", text: "3억 이상" }
-        ]
-      },
-      wolse: {
-        label: "희망 보증금 (월세 기준)",
-        options: [
-          { value: "", text: "전체 보증금" },
-          { value: "0-500", text: "500만원 이하" },
-          { value: "500-1000", text: "500만원 ~ 1,000만원" },
-          { value: "1000-2000", text: "1,000만원 ~ 2,000만원" },
-          { value: "2000-5000", text: "2,000만원 ~ 5,000만원" },
-          { value: "5000-999999999", text: "5,000만원 이상" }
-        ]
-      }
-    };
-
-    function escapeHtml(str) {
-      return String(str ?? "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;")
-        .replace(/'/g, "&#39;");
-    }
-
-    function updatePriceOptions() {
-      const dealType = document.getElementById("dealTypeSelect").value;
-      const key = dealType === "전세" ? "jeonse" : dealType === "월세" ? "wolse" : "default";
-      const cfg = PRICE_OPTIONS[key];
-
-      document.getElementById("priceLabel").textContent = cfg.label;
-      document.getElementById("priceSelect").innerHTML = cfg.options
-        .map(o => `<option value="${escapeHtml(o.value)}">${escapeHtml(o.text)}</option>`)
-        .join("");
-    }
-
-    function parsePriceToManwon(raw) {
-      if (raw === null || raw === undefined) return NaN;
-      const cleaned = String(raw)
-        .replace(/매매|전세|월세|보증금/g, "")
-        .replace(/,/g, "")
-        .replace(/\s+/g, "");
-      if (!cleaned) return NaN;
-
-      const target = cleaned.split("/")[0];
-
-      if (target.includes("억")) {
-        const parts = target.split("억");
-        const eok = parseFloat(parts[0].replace(/[^0-9.]/g, "")) || 0;
-        const rest = parts[1] || "";
-        let man = 0;
-        if (rest.includes("천")) {
-          man = (parseFloat(rest.replace(/[^0-9.]/g, "")) || 0) * 1000;
-        } else if (rest) {
-          man = parseFloat(rest.replace(/[^0-9.]/g, "")) || 0;
-        }
-        return eok * 10000 + man;
-      }
-
-      const num = parseFloat(target.replace(/[^0-9.]/g, ""));
-      if (isNaN(num)) return NaN;
-      if (num > 0 && num < 50 && target.includes(".")) return num * 10000;
-      return num;
-    }
-
-    function getAreaGroup(raw) {
-      const s = String(raw || "").trim();
-      const numMatch = s.match(/(\d+(\.\d+)?)/);
-      if (!numMatch) return "etc";
-      const val = parseFloat(numMatch[1]);
-      if ((val >= 50 && val < 68) || (val >= 22 && val <= 26)) return "59";
-      if ((val >= 68 && val < 80) || (val >= 27 && val <= 31)) return "74";
-      if ((val >= 80 && val < 95) || (val >= 32 && val <= 36)) return "84";
-      return "etc";
-    }
-
-    function cleanFloorText(raw) {
-      const s = String(raw || "").trim();
-      if (!s) return "";
-      if (s.includes("GMT") || s.includes("표준시")) {
-        const d = new Date(s);
-        if (!isNaN(d.getTime())) {
-          return `${d.getMonth() + 1}/${d.getDate()}`;
-        }
-        return "";
-      }
-      return s;
-    }
-
-    function formatPrice(raw) {
-      const s = String(raw || "").trim();
-      if (!s) return "가격 문의";
-      if (s.includes("억") || s.includes("/")) return s;
-      const num = parsePriceToManwon(s);
-      if (isNaN(num)) return s;
-      const eok = Math.floor(num / 10000);
-      const man = Math.round(num % 10000);
-      if (eok > 0 && man > 0) return `${eok}억 ${man.toLocaleString()}`;
-      if (eok > 0) return `${eok}억`;
-      return `${man.toLocaleString()}만원`;
-    }
-
-    function badgeClass(dealType) {
-      if (dealType.includes("전세")) return "badge jeonse";
-      if (dealType.includes("월세")) return "badge wolse";
-      return "badge";
-    }
-
-    function populateComplexOptions(items) {
-      const select = document.getElementById("complexSelect");
-      const unique = [...new Set(
-        items.map(x => String(x["단지명"] || "").trim()).filter(Boolean)
-      )].sort((a, b) => a.localeCompare(b, "ko"));
-
-      select.innerHTML =
-        '<option value="">전체 단지</option>' +
-        unique.map(name => `<option value="${escapeHtml(name)}">${escapeHtml(name)}</option>`).join("");
-    }
-
-    function showInitialGuide() {
-      document.getElementById("countText").textContent = isLoaded
-        ? "조건 선택 후 검색해 주세요"
-        : "매물 불러오기 대기 중";
-      document.getElementById("resultList").innerHTML = `
-        <div class="empty">
-          원하시는 조건을 선택한 뒤<br />
-          <strong>[조건으로 매물 검색]</strong> 버튼을 눌러주세요.
-        </div>`;
-    }
-
-    function showErrorBox(title, detail) {
-      document.getElementById("countText").textContent = "연결 확인 필요";
-      document.getElementById("resultList").innerHTML = `
-        <div class="error-box">
-          <strong>${escapeHtml(title)}</strong>
-          <code>${escapeHtml(detail)}</code>
-        </div>`;
-    }
-
-    function renderList(items) {
-      const listEl = document.getElementById("resultList");
-      document.getElementById("countText").textContent = `검색 결과 ${items.length}건`;
-
-      if (!items.length) {
-        listEl.innerHTML = `
-          <div class="empty">
-            선택하신 조건에 맞는 공개 매물이 없습니다.<br />
-            조건을 넓히거나 <strong>${PHONE}</strong>으로 문의해 주세요.
-          </div>`;
-        return;
-      }
-
-      listEl.innerHTML = items.map(item => {
-        const complex = String(item["단지명"] || "").trim();
-        const dealType = String(item["거래유형"] || "매매").trim();
-        const area = String(item["평형"] || "").trim();
-        const priceDisplay = formatPrice(item["가격"]);
-        const dong = String(item["동"] || "").trim();
-        const hoFloor = cleanFloorText(item["호수(층)"]);
-        const feature = String(item["특징"] || "").trim();
-
-        const locText = [dong, hoFloor].filter(Boolean).join(" ") || "-";
-        const smsBody = encodeURIComponent(
-          `[매물문의] ${complex} / ${dealType} / ${area} / ${priceDisplay} (${locText})`
-        );
-
-        return `
-          <article class="card">
-            <div class="card-top">
-              <div>
-                <span class="${badgeClass(dealType)}">${escapeHtml(dealType)}</span>
-                <div class="complex-title">${escapeHtml(complex)}</div>
-              </div>
-              <div class="price">${escapeHtml(priceDisplay)}</div>
-            </div>
-            <div class="meta">
-              평형: <strong>${escapeHtml(area || "-")}</strong> · 동/층: <strong>${escapeHtml(locText)}</strong>
-            </div>
-            ${feature ? `<div class="feature">${escapeHtml(feature)}</div>` : ""}
-            <a class="contact-btn" href="sms:${PHONE}?body=${smsBody}">이 매물 문자 문의하기</a>
-          </article>`;
-      }).join("");
-    }
-
-    function applyFilter() {
-      if (!isLoaded) {
-        showErrorBox(
-          "아직 매물 데이터를 불러오지 못했습니다.",
-          "API_URL 설정과 Apps Script 웹 앱 배포 권한(모든 사용자)을 먼저 확인해 주세요."
-        );
-        return;
-      }
-
-      const complexVal = document.getElementById("complexSelect").value.trim();
-      const dealTypeVal = document.getElementById("dealTypeSelect").value.trim();
-      const areaVal = document.getElementById("areaSelect").value;
-      const priceVal = document.getElementById("priceSelect").value;
-
-      const filtered = allListings.filter(item => {
-        const itemComplex = String(item["단지명"] || "").trim();
-        const itemDealType = String(item["거래유형"] || "").trim();
-        const itemAreaGroup = getAreaGroup(item["평형"]);
-        const itemPrice = parsePriceToManwon(item["가격"]);
-
-        if (complexVal && itemComplex !== complexVal) return false;
-        if (dealTypeVal && !itemDealType.includes(dealTypeVal)) return false;
-        if (areaVal && itemAreaGroup !== areaVal) return false;
-
-        if (priceVal) {
-          const [minP, maxP] = priceVal.split("-").map(Number);
-          if (isNaN(itemPrice)) return false;
-          if (itemPrice < minP || itemPrice > maxP) return false;
-        }
-        return true;
-      });
-
-      renderList(filtered);
-    }
-
-    async function loadListings() {
-      if (!API_URL || API_URL.includes("여기에_웹앱_ID_입력")) {
-        showErrorBox(
-          "API_URL이 아직 교체되지 않았습니다.",
-          "listings.html 상단의 API_URL을 Google Apps Script 웹 앱(/exec) 주소로 바꿔 주세요."
-        );
-        return;
-      }
-
-      try {
-        const res = await fetch(API_URL, { cache: "no-store" });
-        const text = await res.text();
-        if (!res.ok) {
-          throw new Error(`HTTP ${res.status}: ${text.slice(0, 180)}`);
-        }
-
-        let data;
-        try {
-          data = JSON.parse(text);
-        } catch {
-          throw new Error(`JSON 파싱 실패 (로그인/권한 화면 가능): ${text.slice(0, 180)}`);
-        }
-
-        const rows = Array.isArray(data) ? data : (data.items || data.listings || []);
-        if (!Array.isArray(rows)) {
-          throw new Error("응답 형식이 배열이 아닙니다.");
-        }
-
-        allListings = rows;
-        isLoaded = true;
-        populateComplexOptions(allListings);
-        document.getElementById("updateHint").textContent = `등록 매물 ${allListings.length}건`;
+      if (!dealTypeVal) {
         showInitialGuide();
-      } catch (err) {
-        console.error(err);
-        isLoaded = false;
-        showErrorBox("구글 스프레드시트 데이터를 불러오지 못했습니다.", err.message || String(err));
+        return;
       }
-    }
 
-    document.getElementById("dealTypeSelect").addEventListener("change", updatePriceOptions);
-    document.getElementById("searchBtn").addEventListener("click", applyFilter);
-    document.getElementById("resetBtn").addEventListener("click", () => {
-      document.getElementById("complexSelect").value = "";
+const filtered = allListings.filter(item => {
+const itemComplex = String(item["단지명"] || "").trim();
+const itemDealType = String(item["거래유형"] || "").trim();
+const itemAreaGroup = getAreaGroup(item["평형"]);
+const itemPrice = parsePriceToManwon(item["가격"]);
+
+if (complexVal && itemComplex !== complexVal) return false;
+        if (dealTypeVal && !itemDealType.includes(dealTypeVal)) return false;
+        if (!itemDealType.includes(dealTypeVal)) return false;
+if (areaVal && itemAreaGroup !== areaVal) return false;
+
+if (priceVal) {
+@@ -437,8 +440,8 @@ <h1>맞춤 매물 찾기</h1>
+document.getElementById("dealTypeSelect").addEventListener("change", updatePriceOptions);
+document.getElementById("searchBtn").addEventListener("click", applyFilter);
+document.getElementById("resetBtn").addEventListener("click", () => {
+      document.getElementById("dealTypeSelect").value = "";
+document.getElementById("complexSelect").value = "";
       document.getElementById("dealTypeSelect").value = "매매";
-      document.getElementById("areaSelect").value = "";
-      updatePriceOptions();
-      showInitialGuide();
-    });
-
-    updatePriceOptions();
-    loadListings();
-  </script>
-</body>
-</html>
+document.getElementById("areaSelect").value = "";
+updatePriceOptions();
+showInitialGuide();
