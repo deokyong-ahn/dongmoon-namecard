@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.21 13:59",
+  "updated_at": "12.22 11:05",
   "month_label": "2026.07~12 기준",
   "top_deal": {
     "date": "2026.07.18",
@@ -12,6 +12,26 @@
     "is_target": true
   },
   "deals": [
+    {
+      "date": "2026.12.21",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "74.766",
+      "floor": "23",
+      "price": 29900,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.19",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "74.766",
+      "floor": "12",
+      "price": 29500,
+      "is_dongmun": true,
+      "is_target": true
+    },
     {
       "date": "2026.12.17",
       "dong": "칠원동",
@@ -1183,6 +1203,16 @@
       "is_target": true
     },
     {
+      "date": "2026.12.19",
+      "dong": "동삭동",
+      "apt": "평택지제역자이",
+      "area": "59.9965",
+      "floor": "20",
+      "price": 71000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
       "date": "2026.12.17",
       "dong": "동삭동",
       "apt": "e편한세상지제역",
@@ -1295,6 +1325,16 @@
     {
       "date": "2026.12.12",
       "dong": "동삭동",
+      "apt": "지제역푸르지오엘리아츠",
+      "area": "84.2702",
+      "floor": "8",
+      "price": 48500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.12",
+      "dong": "동삭동",
       "apt": "더샵지제역센트럴파크2BL",
       "area": "74.9929",
       "floor": "4",
@@ -1356,6 +1396,26 @@
       "date": "2026.12.10",
       "dong": "동삭동",
       "apt": "힐스테이트지제역",
+      "area": "84.9542",
+      "floor": "9",
+      "price": 67000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.10",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역퍼스티움",
+      "area": "84.727",
+      "floor": "27",
+      "price": 61900,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.10",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
       "area": "74.9872",
       "floor": "14",
       "price": 56750,
@@ -1389,6 +1449,16 @@
       "area": "59.8696",
       "floor": "6",
       "price": 46900,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.10",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크1BL",
+      "area": "74.9744",
+      "floor": "2",
+      "price": 37500,
       "is_dongmun": false,
       "is_target": true
     },
@@ -1569,6 +1639,16 @@
       "area": "59.5153",
       "floor": "1",
       "price": 27500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.04",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이3단지",
+      "area": "84.5568",
+      "floor": "19",
+      "price": 44000,
       "is_dongmun": false,
       "is_target": true
     },
@@ -2215,6 +2295,16 @@
     {
       "date": "2026.11.18",
       "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "74.9872",
+      "floor": "6",
+      "price": 52000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.18",
+      "dong": "동삭동",
       "apt": "평택지제역자이",
       "area": "84.9807",
       "floor": "22",
@@ -2369,6 +2459,16 @@
       "area": "84.727",
       "floor": "16",
       "price": 63000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.15",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "59.9989",
+      "floor": "3",
+      "price": 45800,
       "is_dongmun": false,
       "is_target": true
     },
@@ -2911,258 +3011,158 @@
       "price": 44800,
       "is_dongmun": false,
       "is_target": true
-    },
-    {
-      "date": "2026.11.08",
-      "dong": "동삭동",
-      "apt": "더샵지제역센트럴파크1BL",
-      "area": "59.6236",
-      "floor": "7",
-      "price": 36700,
-      "is_dongmun": false,
-      "is_target": true
-    },
-    {
-      "date": "2026.11.08",
-      "dong": "동삭동",
-      "apt": "평택센트럴자이1단지",
-      "area": "59.5153",
-      "floor": "20",
-      "price": 33800,
-      "is_dongmun": false,
-      "is_target": true
-    },
-    {
-      "date": "2026.11.07",
-      "dong": "지제동",
-      "apt": "지제역더샵센트럴시티",
-      "area": "84.9264",
-      "floor": "11",
-      "price": 92000,
-      "is_dongmun": false,
-      "is_target": true
-    },
-    {
-      "date": "2026.11.07",
-      "dong": "지제동",
-      "apt": "지제역더샵센트럴시티",
-      "area": "64.9377",
-      "floor": "19",
-      "price": 84900,
-      "is_dongmun": false,
-      "is_target": true
-    },
-    {
-      "date": "2026.11.07",
-      "dong": "동삭동",
-      "apt": "평택지제역자이",
-      "area": "84.9953",
-      "floor": "25",
-      "price": 80000,
-      "is_dongmun": false,
-      "is_target": true
-    },
-    {
-      "date": "2026.11.07",
-      "dong": "동삭동",
-      "apt": "힐스테이트지제역",
-      "area": "84.9974",
-      "floor": "24",
-      "price": 68500,
-      "is_dongmun": false,
-      "is_target": true
-    },
-    {
-      "date": "2026.11.07",
-      "dong": "동삭동",
-      "apt": "힐스테이트지제역퍼스티움",
-      "area": "84.727",
-      "floor": "14",
-      "price": 61000,
-      "is_dongmun": false,
-      "is_target": true
-    },
-    {
-      "date": "2026.11.07",
-      "dong": "동삭동",
-      "apt": "힐스테이트지제역",
-      "area": "74.9872",
-      "floor": "17",
-      "price": 59700,
-      "is_dongmun": false,
-      "is_target": true
-    },
-    {
-      "date": "2026.11.07",
-      "dong": "동삭동",
-      "apt": "e편한세상지제역",
-      "area": "84.052",
-      "floor": "7",
-      "price": 52200,
-      "is_dongmun": false,
-      "is_target": true
-    },
-    {
-      "date": "2026.11.07",
-      "dong": "동삭동",
-      "apt": "더샵지제역센트럴파크1BL",
-      "area": "83.7111",
-      "floor": "23",
-      "price": 49500,
-      "is_dongmun": false,
-      "is_target": true
     }
   ],
   "news": [
     {
-      "title": "1월 전국 아파트 입주물량 39% 감소…서울 465가구 그쳐",
-      "link": "https://www.fnnews.com/news/202612211304502381",
-      "pubDate": "2026-12-21 13:45"
+      "title": "\"금방 갚을게\" 1억 8천 꿀꺽…공소시효 만료 12일 전 덜미",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008904327&plink=ORI&cooper=NAVER",
+      "pubDate": "2026-12-22 11:00"
     },
     {
-      "title": "새해 첫달 아파트 1만가구 입주… 서울, 연간 31.5% 감소",
-      "link": "https://www.dt.co.kr/article/12101651?ref=naver",
-      "pubDate": "2026-12-21 13:18"
+      "title": "공소시효 만료 12일 앞두고…1억8천만원 사기 혐의 60대 구속",
+      "link": "https://www.yna.co.kr/view/AKR20261222067600063?input=1195m",
+      "pubDate": "2026-12-22 10:43"
     },
     {
-      "title": "새해 첫달 아파트 입주물량 1만세대",
-      "link": "https://www.naeil.com/news/read/613081?ref=naver",
-      "pubDate": "2026-12-21 13:02"
+      "title": "[2027 경제정책] 반도체 내년에도 호황…고금리는 내수 복병",
+      "link": "https://www.yna.co.kr/view/AKR20261221134000002?input=1195m",
+      "pubDate": "2026-12-22 10:29"
     },
     {
-      "title": "평택 고덕 견본주택 광고물 적법성 논란…행정조치 예고",
-      "link": "https://www.newstnt.com/news/articleView.html?idxno=735028",
-      "pubDate": "2026-12-21 12:02"
+      "title": "내년 1월 아파트 입주 물량 '반토막'…서울 공급 부족에 전월세난 우려",
+      "link": "https://www.thepublic.kr/news/articleView.html?idxno=332595",
+      "pubDate": "2026-12-22 10:26"
     },
     {
-      "title": "내년 아파트 입주물량 2% 증가…경기도 빼면 되레 감소",
-      "link": "https://www.tfmedia.co.kr/news/article.html?no=209910",
-      "pubDate": "2026-12-21 11:44"
+      "title": "'한화포레나 지제역' 선착순 분양...\"5개 노선, 평택 중심서 공급\"",
+      "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174238",
+      "pubDate": "2026-12-22 10:26"
     },
     {
-      "title": "아파트 4채 중 1채는 30년 초과…원도심 신축 희소성 커져",
-      "link": "https://www.newsis.com/view/NISX20261221_0003917235",
-      "pubDate": "2026-12-21 11:40"
+      "title": "철근 누락 GTX 삼성역, 철거 대신 보강…내년 5~6월 무정차 통과",
+      "link": "https://www.sedaily.com/article/20129586?ref=naver",
+      "pubDate": "2026-12-22 10:19"
     },
     {
-      "title": "1월 서울 입주물량 500가구 채 안 돼 … 봄 이사철 전셋값 더 뛰나",
-      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150190.html",
-      "pubDate": "2026-12-21 11:40"
+      "title": "삼성 평택캠퍼스 직주근접···'한화포레나 지제역' 1098가구 선착순",
+      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507131",
+      "pubDate": "2026-12-22 10:11"
     },
     {
-      "title": "내년 1월 입주아파트 올해의 ‘반토막’…서울은 고작 465가구뿐",
-      "link": "https://www.mk.co.kr/article/12239113",
-      "pubDate": "2026-12-21 11:34"
+      "title": "'한화포레나 지제역' 선착순 분양 돌입",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2033900",
+      "pubDate": "2026-12-22 10:10"
     },
     {
-      "title": "내년 1월 전국 아파트 입주물량 1만426호…올보다 59%↓",
-      "link": "http://www.seouleconews.com/news/articleView.html?idxno=95785",
-      "pubDate": "2026-12-21 11:18"
+      "title": "한화포레나 지제역, 잔여가구 선착순 분양…교통·직주근접 강점",
+      "link": "https://www.tfmedia.co.kr/news/article.html?no=209988",
+      "pubDate": "2026-12-22 10:06"
     },
     {
-      "title": "내년 1월 전국 아파트 입주물량 반토막···올해 대비 59%↓",
-      "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269908",
-      "pubDate": "2026-12-21 11:04"
+      "title": "신반포12차·송파미성 등 재건축 속도…서울 7곳서 ‘5914가구’ 공급 탄...",
+      "link": "https://biz.heraldcorp.com/article/10976653?ref=naver",
+      "pubDate": "2026-12-22 10:01"
     },
     {
-      "title": "새해 1월 전국 아파트 1만 426가구 입주…지난해 절반도 못 미쳐",
-      "link": "https://www.newspim.com/news/view/20261221000362",
-      "pubDate": "2026-12-21 11:04"
+      "title": "직방, 내년 1월 아파트 입주물량 1만426가구…전년 동월 대비 58.5% 감소",
+      "link": "https://www.ppss.kr/news/articleView.html?idxno=327733",
+      "pubDate": "2026-12-22 09:28"
     },
     {
-      "title": "내년 1월 아파트 입주 1만426가구…58.5% 감소",
-      "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82859",
-      "pubDate": "2026-12-21 10:58"
+      "title": "내년 1월 아파트 입주 ‘반토막’...1만가구 중 서울은 465가구",
+      "link": "https://www.mk.co.kr/article/12239927",
+      "pubDate": "2026-12-22 07:49"
     },
     {
-      "title": "'대자보' '광장 집회'...대학생, '독재 저항' 무기로 기성 정치 '훈계'",
-      "link": "https://www.jasm.co.kr/news/view/328758/?sc=Naver",
-      "pubDate": "2026-12-21 10:58"
+      "title": "[청약 브리핑] 3억~5억원대 공공분양 2122가구..평택 고덕 특별공급",
+      "link": "https://kpenews.com/View.aspx?No=4369056",
+      "pubDate": "2026-12-22 07:44"
     },
     {
-      "title": "“서울 전세 비상? 경기도는 전쟁”…매물 67% 증발하고 전셋값 2배 폭등",
-      "link": "https://www.mk.co.kr/article/12239081",
-      "pubDate": "2026-12-21 10:57"
+      "title": "용인 등 '반도체 호재' 경기 남부 청약 '찬바람' … 21곳 중 15곳 1순위 ...",
+      "link": "http://www.queen.co.kr/news/articleView.html?idxno=468324",
+      "pubDate": "2026-12-22 07:00"
     },
     {
-      "title": "내년 아파트 입주 18.7만 세대…서울 32% 급감",
-      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210062&t=NN",
-      "pubDate": "2026-12-21 10:52"
+      "title": "[Who Is ?] 정태순 장금상선 대표이사 회장",
+      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454543",
+      "pubDate": "2026-12-22 07:00"
     },
     {
-      "title": "새해 아파트 입주물량 1만426세대…전년 동월 절반에도 못 미쳐",
-      "link": "https://www.ziksir.com/news/articleView.html?idxno=157732",
-      "pubDate": "2026-12-21 10:28"
+      "title": "[천지일보 이슈종합] 중앙대 조희대 탄핵 규탄안 가결·대학가 공동행동...",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3459434",
+      "pubDate": "2026-12-22 07:00"
     },
     {
-      "title": "새해 첫 달부터 입주물량 반토막…서울 465가구, 인천은 '0'",
-      "link": "https://www.mt.co.kr/estate/2026/12/21/2026122108394676689",
-      "pubDate": "2026-12-21 10:21"
+      "title": "'반도체 호재' 경기 남부도 청약 한파…21곳 중 15곳 1순위 미달",
+      "link": "https://www.news1.kr/realestate/general/6394155",
+      "pubDate": "2026-12-22 05:40"
     },
     {
-      "title": "내년 1월 아파트 입주 반토막…서울 465가구뿐",
-      "link": "https://www.metroseoul.co.kr/article/20261221500181",
-      "pubDate": "2026-12-21 10:18"
+      "title": "서울 465가구뿐… 새해 초부터 입주 '반토막'",
+      "link": "https://www.mt.co.kr/estate/2026/12/22/2026122119485353046",
+      "pubDate": "2026-12-22 03:50"
     },
     {
-      "title": "새해 첫달 수도권 아파트 입주 물량 4천529가구",
-      "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044746",
-      "pubDate": "2026-12-21 10:18"
+      "title": "평택 효성해링턴 2단지 동대표 해임 갈등…시 “행정지도만으론 해임 사...",
+      "link": "https://www.news2day.co.kr/article/20261221500124",
+      "pubDate": "2026-12-21 18:26"
     },
     {
-      "title": "\"경기 늘고, 서울 줄고\" 정미년(丁未年) 아파트 입주 '극과 극'",
-      "link": "http://www.newsprime.co.kr/news/article.html?no=760021",
-      "pubDate": "2026-12-21 10:16"
+      "title": "내년 1월 아파트 입주 1만426가구…전월보다 38.7% 감소",
+      "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=421987",
+      "pubDate": "2026-12-21 17:30"
     },
     {
-      "title": "내년 1월 전국 아파트 입주 1만426가구···전년比 58.5%↓",
-      "link": "https://www.seoulfn.com/news/articleView.html?idxno=646302",
-      "pubDate": "2026-12-21 10:12"
+      "title": "내년 아파트 입주 18.7만가구…경기·대전 늘고 대구·경남 '뚝'",
+      "link": "https://www.hankyung.com/article/2026122134851",
+      "pubDate": "2026-12-21 17:16"
     },
     {
-      "title": "내년 1월 아파트 입주 1만426가구…전년比 절반 이상 감소",
-      "link": "https://www.viva100.com/article/20261221500252",
-      "pubDate": "2026-12-21 10:02"
+      "title": "[프로필]국세청 서기관 승진(41명)",
+      "link": "https://www.taxtimes.co.kr/news/article.html?no=278356",
+      "pubDate": "2026-12-21 17:16"
     },
     {
-      "title": "“서울 입주 465가구뿐” 내년 1월 아파트 입주 ‘반토막’…전세 대란...",
-      "link": "https://www.mk.co.kr/article/12239019",
-      "pubDate": "2026-12-21 09:59"
+      "title": "[프로필] 국세청 2026년 12월 28일자 서기관 승진자",
+      "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61666",
+      "pubDate": "2026-12-21 16:40"
     },
     {
-      "title": "새해 1월 전국 아파트 입주물량 1만426호…올해보다 59% '급감'",
-      "link": "https://www.jasm.co.kr/news/view/328760/?sc=Naver",
-      "pubDate": "2026-12-21 09:48"
+      "title": "새해 첫달부터 입주 반토막 … 서울아파트는 465가구뿐",
+      "link": "https://www.mk.co.kr/article/12239418",
+      "pubDate": "2026-12-21 16:36"
     },
     {
-      "title": "새해 첫달 아파트 입주 1만426가구…전년 동월보다 58.5% 감소",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516190",
-      "pubDate": "2026-12-21 09:42"
+      "title": "북아현3구역 평조합, '충정로 환승역사 신설' 정책제안서 제출",
+      "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733818",
+      "pubDate": "2026-12-21 16:08"
     },
     {
-      "title": "내년 1월 전국 아파트 입주물량 1만426호…올해 대비 59%↓",
-      "link": "https://www.yna.co.kr/view/AKR20261221032100003?input=1195m",
-      "pubDate": "2026-12-21 09:26"
+      "title": "새해 첫달 아파트 1만가구 입주… 충북 1980가구로 지역 최다",
+      "link": "https://www.dynews.co.kr/news/articleView.html?idxno=879401",
+      "pubDate": "2026-12-21 15:28"
     },
     {
-      "title": "대우산업개발㈜·한울개발㈜, 평택 신촌2지구 도시개발 손잡는다",
-      "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88861",
-      "pubDate": "2026-12-21 09:00"
+      "title": "[포커스] '미분양 무덤' 평택…힐스테이트 고덕엘리스트, 혐오시설 악재...",
+      "link": "http://www.srtimes.kr/news/articleView.html?idxno=220930",
+      "pubDate": "2026-12-21 15:28"
     },
     {
-      "title": "박정주 홍성군수, 9732억원 승부수…\"2027년 민생·경제 살리고 홍성 미...",
-      "link": "https://www.tournews21.com/news/articleView.html?idxno=150858",
-      "pubDate": "2026-12-21 05:56"
+      "title": "서울은 줄고 경기는 늘고…내년 새 아파트 입주 '극과 극'",
+      "link": "https://www.hankyung.com/article/202612212942i",
+      "pubDate": "2026-12-21 15:15"
     },
     {
-      "title": "번화가 길거리에서 사람들은 왜 사라졌을까…거리엔 사람이 없는데 맛집...",
-      "link": "https://weekly.khan.co.kr/article/202612202313001",
-      "pubDate": "2026-12-20 23:14"
+      "title": "북아현3구역 평조합, 충정로역 경의선 환승 신설 제안…15년 표류 돌파구...",
+      "link": "http://www.popcornnews.net/news/articleView.html?idxno=144955",
+      "pubDate": "2026-12-21 15:06"
     },
     {
-      "title": "눈덩이처럼 커진 '조희대 탄핵' 반발... 총학 공동행동 23일 탄핵소추 반...",
-      "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526760",
-      "pubDate": "2026-12-20 22:12"
+      "title": "내년 입주 가뭄 본격화…전국 아파트 입주물량 59% '뚝'",
+      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190185.html",
+      "pubDate": "2026-12-21 14:51"
     }
   ]
 }
