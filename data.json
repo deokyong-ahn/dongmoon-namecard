@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.25 09:07",
+  "updated_at": "12.26 08:54",
   "month_label": "2026.07~12 기준",
   "top_deal": {
     "date": "2026.07.18",
@@ -553,222 +553,212 @@
       "is_target": true
     },
     {
-      "date": "2026.09.30",
+      "date": "2026.08.30",
       "dong": "칠원동",
-      "apt": "동문디이스트 5단지",
-      "area": "84.9942",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "25",
+      "price": 33500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.28",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "59.7056",
+      "floor": "6",
+      "price": 25000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.25",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "59.7056",
       "floor": "2",
-      "price": 40000,
+      "price": 25500,
       "is_dongmun": true,
       "is_target": true
     },
     {
-      "date": "2026.09.30",
+      "date": "2026.08.24",
       "dong": "칠원동",
       "apt": "동문디이스트 3단지",
-      "area": "74.766",
-      "floor": "6",
-      "price": 32500,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.28",
-      "dong": "칠원동",
-      "apt": "동문디이스트 4단지",
-      "area": "59.7109",
-      "floor": "8",
-      "price": 26000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.27",
-      "dong": "칠원동",
-      "apt": "동문디이스트 4단지",
-      "area": "59.7056",
-      "floor": "13",
-      "price": 26500,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.23",
-      "dong": "칠원동",
-      "apt": "동문디이스트 3단지",
-      "area": "74.766",
-      "floor": "6",
-      "price": 30300,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.19",
-      "dong": "칠원동",
-      "apt": "동문디이스트 2단지",
-      "area": "84.9718",
-      "floor": "23",
-      "price": 32300,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.19",
-      "dong": "칠원동",
-      "apt": "동문디이스트 1단지",
-      "area": "74.766",
-      "floor": "21",
-      "price": 30000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.18",
-      "dong": "칠원동",
-      "apt": "동문디이스트 1단지",
-      "area": "59.7056",
-      "floor": "5",
-      "price": 26500,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.17",
-      "dong": "칠원동",
-      "apt": "동문디이스트 4단지",
-      "area": "73.4148",
-      "floor": "25",
-      "price": 29000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.16",
-      "dong": "칠원동",
-      "apt": "동문디이스트 2단지",
-      "area": "74.766",
-      "floor": "5",
-      "price": 30700,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.16",
-      "dong": "칠원동",
-      "apt": "동문디이스트 4단지",
-      "area": "73.4148",
-      "floor": "13",
-      "price": 28500,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.14",
-      "dong": "칠원동",
-      "apt": "동문디이스트 3단지",
-      "area": "59.7056",
-      "floor": "25",
-      "price": 27000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.13",
-      "dong": "칠원동",
-      "apt": "동문디이스트 3단지",
-      "area": "74.766",
-      "floor": "20",
-      "price": 32000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.12",
-      "dong": "칠원동",
-      "apt": "동문디이스트 2단지",
-      "area": "84.9718",
-      "floor": "8",
-      "price": 32000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.10",
-      "dong": "칠원동",
-      "apt": "동문디이스트 3단지",
-      "area": "74.766",
-      "floor": "15",
-      "price": 32500,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.09",
-      "dong": "칠원동",
-      "apt": "동문디이스트 3단지",
-      "area": "74.766",
-      "floor": "27",
-      "price": 31900,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.09",
-      "dong": "칠원동",
-      "apt": "동문디이스트 2단지",
-      "area": "59.7056",
-      "floor": "10",
-      "price": 27000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.07",
-      "dong": "칠원동",
-      "apt": "동문디이스트 3단지",
-      "area": "59.7056",
-      "floor": "25",
-      "price": 28000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.03",
-      "dong": "칠원동",
-      "apt": "동문디이스트 1단지",
-      "area": "59.7056",
-      "floor": "6",
+      "area": "59.9701",
+      "floor": "4",
       "price": 26900,
       "is_dongmun": true,
       "is_target": true
     },
     {
-      "date": "2026.09.02",
+      "date": "2026.08.24",
       "dong": "칠원동",
-      "apt": "동문디이스트 3단지",
-      "area": "59.9701",
-      "floor": "20",
-      "price": 28000,
+      "apt": "동문디이스트 2단지",
+      "area": "59.7109",
+      "floor": "10",
+      "price": 26900,
       "is_dongmun": true,
       "is_target": true
     },
     {
-      "date": "2026.09.01",
+      "date": "2026.08.23",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.7056",
+      "floor": "9",
+      "price": 27800,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.22",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "74.6181",
+      "floor": "10",
+      "price": 29700,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.21",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "84.9718",
+      "floor": "16",
+      "price": 33660,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.20",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "74.766",
+      "floor": "6",
+      "price": 29700,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.19",
       "dong": "칠원동",
       "apt": "동문디이스트 4단지",
       "area": "84.9718",
-      "floor": "23",
-      "price": 34000,
+      "floor": "13",
+      "price": 33500,
       "is_dongmun": true,
       "is_target": true
     },
     {
-      "date": "2026.09.01",
+      "date": "2026.08.19",
       "dong": "칠원동",
       "apt": "동문디이스트 1단지",
+      "area": "74.766",
+      "floor": "14",
+      "price": 30000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.18",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "74.766",
+      "floor": "23",
+      "price": 30000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.18",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "74.766",
+      "floor": "11",
+      "price": 29000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.15",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "84.9718",
+      "floor": "5",
+      "price": 32000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.14",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "15",
+      "price": 31700,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.14",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "59.7056",
+      "floor": "16",
+      "price": 26000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.13",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "84.9718",
+      "floor": "16",
+      "price": 32900,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.10",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
       "area": "84.9718",
       "floor": "7",
-      "price": 33500,
+      "price": 38500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.07",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "9",
+      "price": 31200,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.05",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "74.766",
+      "floor": "14",
+      "price": 29500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.05",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.7056",
+      "floor": "15",
+      "price": 28000,
       "is_dongmun": true,
       "is_target": true
     },
@@ -2604,16 +2594,6 @@
     },
     {
       "date": "2026.11.13",
-      "dong": "동삭동",
-      "apt": "힐스테이트지제역퍼스티움",
-      "area": "59.956",
-      "floor": "14",
-      "price": 46000,
-      "is_dongmun": false,
-      "is_target": true
-    },
-    {
-      "date": "2026.11.13",
       "dong": "세교동",
       "apt": "힐스테이트평택3차(3-1블록)",
       "area": "84.87",
@@ -3011,13 +2991,83 @@
       "price": 44800,
       "is_dongmun": false,
       "is_target": true
+    },
+    {
+      "date": "2026.11.08",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크1BL",
+      "area": "59.6236",
+      "floor": "7",
+      "price": 36700,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.08",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이1단지",
+      "area": "59.5153",
+      "floor": "20",
+      "price": 33800,
+      "is_dongmun": false,
+      "is_target": true
     }
   ],
   "news": [
     {
+      "title": "월급 200만원 간호사의 ‘27억’…아파트 2채 두고 월세 25만원 원룸 신...",
+      "link": "https://www.segye.com/newsView/20261226500473?OutUrl=naver",
+      "pubDate": "2026-12-26 05:02"
+    },
+    {
+      "title": "월급 200만원 받던 93년생 간호사…4년 만에 자산 27억 일군 비결",
+      "link": "https://weekly.chosun.com/news/articleView.html?idxno=61071",
+      "pubDate": "2026-12-25 23:25"
+    },
+    {
       "title": "[인사] 우리금융그룹",
-      "link": "https://www.ziksir.com/news/articleView.html?idxno=158493",
-      "pubDate": "2026-12-25 09:04"
+      "link": "https://www.livebiz.today/news/articleView.html?idxno=208072",
+      "pubDate": "2026-12-25 23:04"
+    },
+    {
+      "title": "월급 200만원 간호사 27억 자산 형성…부토리, 아파트 4채 매수한 재테크...",
+      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309444",
+      "pubDate": "2026-12-25 20:38"
+    },
+    {
+      "title": "“월급 200만원, 4년만에 자산 27억 됐습니다”…명품 좋아하던 여성, 돈...",
+      "link": "https://www.mk.co.kr/article/12243055",
+      "pubDate": "2026-12-25 18:17"
+    },
+    {
+      "title": "추미애 경기도정 출범 6개월…42조원 예산 확정·첨단산업 기반 확충",
+      "link": "https://www.etnews.com/20261225000059",
+      "pubDate": "2026-12-25 16:40"
+    },
+    {
+      "title": "출근시간 10분 늘때마다 아파트값 24%씩 빠졌다",
+      "link": "https://www.munhwa.com/article/11641248?ref=naver",
+      "pubDate": "2026-12-25 13:50"
+    },
+    {
+      "title": "성탄절에도 여야 평행선…與 \"권한엔 무거운 책임\" vs 野 \"탄핵 즉시 기...",
+      "link": "https://www.hidomin.com/news/articleView.html?idxno=735339",
+      "pubDate": "2026-12-25 12:02"
+    },
+    {
+      "title": "[인사] 우리은행",
+      "link": "https://www.inthenews.co.kr/news/article.html?no=96408",
+      "pubDate": "2026-12-25 11:50"
+    },
+    {
+      "title": "성탄절 엇갈린 정치권…민주당 '대화·협력' vs 국민의힘 '탄핵 규탄'",
+      "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323081",
+      "pubDate": "2026-12-25 11:31"
+    },
+    {
+      "title": "서울 아파트값 한달째 하락세.. 제주보다 큰 낙폭, 전국 최대",
+      "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69138?feed=na",
+      "pubDate": "2026-12-25 11:27"
     },
     {
       "title": "\"17억 하던 집이 14억이라니\" 5년 버텼는데…수도권 충격의 현주소",
@@ -3025,44 +3075,14 @@
       "pubDate": "2026-12-25 09:01"
     },
     {
-      "title": "새해부터 서울 아파트 입주 가뭄 전망···1월 465가구 그쳐",
-      "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425990",
-      "pubDate": "2026-12-25 09:00"
-    },
-    {
       "title": "HS화성, '천안역 파크드림 리센트' 26일 견본주택 개관",
       "link": "http://www.koreastocknews.com/news/articleView.html?idxno=123038",
       "pubDate": "2026-12-25 09:00"
     },
     {
-      "title": "KB금융, AI플랫폼부문총괄 신설...\"사업부문 중심으로 지주 조직 개편\"",
-      "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771371",
-      "pubDate": "2026-12-25 08:54"
-    },
-    {
-      "title": "[인사] 우리금융지주·우리은행",
-      "link": "https://kpenews.com/View.aspx?No=4374301",
-      "pubDate": "2026-12-25 08:40"
-    },
-    {
-      "title": "[인사] 우리은행",
-      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308776",
-      "pubDate": "2026-12-25 08:28"
-    },
-    {
-      "title": "[인사]우리금융그룹",
-      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127102",
-      "pubDate": "2026-12-25 07:42"
-    },
-    {
-      "title": "장동혁·정점식 투톱, 사법독립 수호·청년행진 앞세워 여론전",
-      "link": "http://www.breaknews.com/1264052",
-      "pubDate": "2026-12-25 07:08"
-    },
-    {
-      "title": "[인사] 우리금융지주·은행",
-      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143461",
-      "pubDate": "2026-12-25 07:06"
+      "title": "새해부터 서울 아파트 입주 가뭄 전망···1월 465가구 그쳐",
+      "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425990",
+      "pubDate": "2026-12-25 09:00"
     },
     {
       "title": "집 앞 대형 공원에 청약 경쟁률 51대 1…'공세권' 아파트 인기",
@@ -3110,36 +3130,6 @@
       "pubDate": "2026-12-24 15:02"
     },
     {
-      "title": "[평택시 정책 브리핑]평택시, 공동주택 우수관리단지 및 착한아파트 표...",
-      "link": "https://www.nspna.com/news/?mode=view&newsid=842301",
-      "pubDate": "2026-12-24 14:52"
-    },
-    {
-      "title": "[위클리오늘] 평택시, 살기 좋은 아파트 2곳 주목",
-      "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806862",
-      "pubDate": "2026-12-24 14:44"
-    },
-    {
-      "title": "서울 아파트값 4주째 내림세…양천·영등포도 하락 전환",
-      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318498",
-      "pubDate": "2026-12-24 14:00"
-    },
-    {
-      "title": "서울 출근 오래 걸릴수록 아파트값 낮다…'서울·경기→서울' 출근 평균...",
-      "link": "https://www.fnnews.com/news/202612241228406288",
-      "pubDate": "2026-12-24 12:56"
-    },
-    {
-      "title": "주택사업 넘어 해외로…반도건설, 성장판 넓힌다",
-      "link": "https://www.fntimes.com/html/view.php?ud=202612241031468549048b718333_18",
-      "pubDate": "2026-12-24 10:44"
-    },
-    {
-      "title": "앞으로 분양가 더 오를까?… 5억원대 신축 '엘리프 시흥 더프라임' 눈길",
-      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076121",
-      "pubDate": "2026-12-24 10:20"
-    },
-    {
       "title": "[오늘의 신문] 대학생·시민 8,500명 국회 집결·공공기관 174곳 지방 이...",
       "link": "http://kor.theasian.asia/archives/427026",
       "pubDate": "2026-12-24 08:14"
@@ -3163,6 +3153,16 @@
       "title": "신촌역 일대 용적률 1000% 고밀개발",
       "link": "https://www.hankyung.com/article/2026122387301",
       "pubDate": "2026-12-23 17:32"
+    },
+    {
+      "title": "삼천리그룹, E 넘어 생활문화·금융으로 百年 성장기반 다진다",
+      "link": "http://amenews.kr/news/view.php?idx=69258",
+      "pubDate": "2026-12-23 17:14"
+    },
+    {
+      "title": "서울 시흥동·신촌역 일대 2967가구 공급…최고 43층 주거단지 들어선다",
+      "link": "https://news.ifm.kr/news/articleView.html?idxno=488185",
+      "pubDate": "2026-12-23 16:22"
     }
   ]
 }
