@@ -1,38 +1,3093 @@
 {
-  "updated_at": "12.27 08:37",
+  "updated_at": "12.27 13:04",
   "month_label": "2026.07~12 기준",
-  "top_deal": null,
-  "deals": [],
+  "top_deal": {
+    "date": "2026.11.09",
+    "dong": "칠원동",
+    "apt": "동문디이스트 5단지",
+    "area": "84.9366",
+    "floor": "13",
+    "price": 43500,
+    "is_dongmun": true,
+    "is_target": true
+  },
+  "deals": [
+    {
+      "date": "2026.12.21",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "74.766",
+      "floor": "23",
+      "price": 29900,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.19",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "74.766",
+      "floor": "12",
+      "price": 29500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.17",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "84.9718",
+      "floor": "4",
+      "price": 37500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.17",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "59.7056",
+      "floor": "8",
+      "price": 22500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.14",
+      "dong": "칠원동",
+      "apt": "동문디이스트 5단지",
+      "area": "84.9942",
+      "floor": "3",
+      "price": 40500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.14",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "84.9718",
+      "floor": "2",
+      "price": 33300,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.13",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "74.6181",
+      "floor": "8",
+      "price": 30100,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.11",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "74.766",
+      "floor": "8",
+      "price": 28500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.11",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "59.7056",
+      "floor": "3",
+      "price": 26000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.09",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.7056",
+      "floor": "5",
+      "price": 26500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.07",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "59.7109",
+      "floor": "14",
+      "price": 25400,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.05",
+      "dong": "칠원동",
+      "apt": "동문디이스트 5단지",
+      "area": "84.9942",
+      "floor": "8",
+      "price": 42000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.30",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "84.9718",
+      "floor": "21",
+      "price": 35500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.29",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.7056",
+      "floor": "24",
+      "price": 28000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.28",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "84.9718",
+      "floor": "16",
+      "price": 34000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.27",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "84.9718",
+      "floor": "8",
+      "price": 33500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.26",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "59.7109",
+      "floor": "24",
+      "price": 27500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.25",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "84.9718",
+      "floor": "16",
+      "price": 37700,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.25",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "73.4148",
+      "floor": "11",
+      "price": 29100,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.22",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "59.9845",
+      "floor": "6",
+      "price": 26900,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.21",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "84.9718",
+      "floor": "9",
+      "price": 32000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.21",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "59.9845",
+      "floor": "10",
+      "price": 27000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.20",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "74.6181",
+      "floor": "18",
+      "price": 30000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.19",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "59.7056",
+      "floor": "10",
+      "price": 25000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.18",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "84.9718",
+      "floor": "13",
+      "price": 33400,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.18",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "74.766",
+      "floor": "10",
+      "price": 29400,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.16",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "84.9718",
+      "floor": "9",
+      "price": 37000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "20",
+      "price": 33000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "19",
+      "price": 32500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "6",
+      "price": 31700,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.7056",
+      "floor": "5",
+      "price": 27000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.13",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "84.9718",
+      "floor": "7",
+      "price": 33000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.12",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "8",
+      "price": 32800,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.12",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "59.7056",
+      "floor": "22",
+      "price": 26500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.09",
+      "dong": "칠원동",
+      "apt": "동문디이스트 5단지",
+      "area": "84.9366",
+      "floor": "13",
+      "price": 43500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.08",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.9701",
+      "floor": "19",
+      "price": 27500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.07",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "59.9845",
+      "floor": "18",
+      "price": 26500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.07",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.7056",
+      "floor": "2",
+      "price": 26000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.06",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "84.9718",
+      "floor": "26",
+      "price": 33550,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.06",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "73.4148",
+      "floor": "12",
+      "price": 29000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.06",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.9701",
+      "floor": "2",
+      "price": 25800,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.10.31",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "84.9718",
+      "floor": "5",
+      "price": 34700,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.10.30",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "74.766",
+      "floor": "10",
+      "price": 30000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.10.30",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "59.7109",
+      "floor": "2",
+      "price": 25800,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.10.23",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "73.4148",
+      "floor": "22",
+      "price": 28800,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.10.23",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "59.7109",
+      "floor": "1",
+      "price": 24900,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.10.22",
+      "dong": "칠원동",
+      "apt": "동문디이스트 5단지",
+      "area": "84.9366",
+      "floor": "3",
+      "price": 39500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.10.20",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "4",
+      "price": 30500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.10.20",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "59.7109",
+      "floor": "12",
+      "price": 26500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.10.18",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.9701",
+      "floor": "4",
+      "price": 26400,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.10.09",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "74.766",
+      "floor": "13",
+      "price": 27000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.10.08",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.9701",
+      "floor": "17",
+      "price": 28000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.10.08",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.7056",
+      "floor": "11",
+      "price": 27900,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.10.02",
+      "dong": "칠원동",
+      "apt": "동문디이스트 5단지",
+      "area": "84.9366",
+      "floor": "2",
+      "price": 40000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.30",
+      "dong": "칠원동",
+      "apt": "동문디이스트 5단지",
+      "area": "84.9942",
+      "floor": "2",
+      "price": 40000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.30",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "6",
+      "price": 32500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.28",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "59.7109",
+      "floor": "8",
+      "price": 26000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.27",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "59.7056",
+      "floor": "13",
+      "price": 26500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.23",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "6",
+      "price": 30300,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.19",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "84.9718",
+      "floor": "23",
+      "price": 32300,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.19",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "74.766",
+      "floor": "21",
+      "price": 30000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.18",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "59.7056",
+      "floor": "5",
+      "price": 26500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.17",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "73.4148",
+      "floor": "25",
+      "price": 29000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.16",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "74.766",
+      "floor": "5",
+      "price": 30700,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.16",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "73.4148",
+      "floor": "13",
+      "price": 28500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.14",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.7056",
+      "floor": "25",
+      "price": 27000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.13",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "20",
+      "price": 32000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.12",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "84.9718",
+      "floor": "8",
+      "price": 32000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.10",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "15",
+      "price": 32500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.09",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "27",
+      "price": 31900,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.09",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "59.7056",
+      "floor": "10",
+      "price": 27000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.07",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.7056",
+      "floor": "25",
+      "price": 28000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.03",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "59.7056",
+      "floor": "6",
+      "price": 26900,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.02",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.9701",
+      "floor": "20",
+      "price": 28000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.01",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "84.9718",
+      "floor": "23",
+      "price": 34000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.09.01",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "84.9718",
+      "floor": "7",
+      "price": 33500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.30",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "25",
+      "price": 33500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.28",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "59.7056",
+      "floor": "6",
+      "price": 25000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.25",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "59.7056",
+      "floor": "2",
+      "price": 25500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.24",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.9701",
+      "floor": "4",
+      "price": 26900,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.24",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "59.7109",
+      "floor": "10",
+      "price": 26900,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.23",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.7056",
+      "floor": "9",
+      "price": 27800,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.22",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "74.6181",
+      "floor": "10",
+      "price": 29700,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.21",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "84.9718",
+      "floor": "16",
+      "price": 33660,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.20",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "74.766",
+      "floor": "6",
+      "price": 29700,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.19",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "84.9718",
+      "floor": "13",
+      "price": 33500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.19",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "74.766",
+      "floor": "14",
+      "price": 30000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.18",
+      "dong": "칠원동",
+      "apt": "동문디이스트 1단지",
+      "area": "74.766",
+      "floor": "23",
+      "price": 30000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.18",
+      "dong": "칠원동",
+      "apt": "동문디이스트 4단지",
+      "area": "74.766",
+      "floor": "11",
+      "price": 29000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.15",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "84.9718",
+      "floor": "5",
+      "price": 32000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.14",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "15",
+      "price": 31700,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.14",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "59.7056",
+      "floor": "16",
+      "price": 26000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.13",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "84.9718",
+      "floor": "16",
+      "price": 32900,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.10",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "84.9718",
+      "floor": "7",
+      "price": 38500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.07",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "9",
+      "price": 31200,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.05",
+      "dong": "칠원동",
+      "apt": "동문디이스트 2단지",
+      "area": "74.766",
+      "floor": "14",
+      "price": 29500,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.08.05",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "59.7056",
+      "floor": "15",
+      "price": 28000,
+      "is_dongmun": true,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.23",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크1BL",
+      "area": "84.7982",
+      "floor": "16",
+      "price": 52200,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.23",
+      "dong": "세교동",
+      "apt": "힐스테이트 평택2차",
+      "area": "64.97",
+      "floor": "17",
+      "price": 36000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.23",
+      "dong": "세교동",
+      "apt": "부영1",
+      "area": "59.94",
+      "floor": "11",
+      "price": 17000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.22",
+      "dong": "세교동",
+      "apt": "힐스테이트평택3차(3-1블록)",
+      "area": "73.42",
+      "floor": "15",
+      "price": 34000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.21",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이2단지",
+      "area": "59.5153",
+      "floor": "15",
+      "price": 32500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.20",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이 4단지",
+      "area": "84.5289",
+      "floor": "16",
+      "price": 40800,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.19",
+      "dong": "동삭동",
+      "apt": "평택지제역자이",
+      "area": "59.9965",
+      "floor": "20",
+      "price": 71000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.19",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "74.7074",
+      "floor": "7",
+      "price": 47200,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.19",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이 5단지",
+      "area": "84.5289",
+      "floor": "16",
+      "price": 44200,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.19",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크1BL",
+      "area": "59.6236",
+      "floor": "17",
+      "price": 38500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.19",
+      "dong": "동삭동",
+      "apt": "현대",
+      "area": "76.61",
+      "floor": "5",
+      "price": 19500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.19",
+      "dong": "세교동",
+      "apt": "개나리",
+      "area": "59.95",
+      "floor": "7",
+      "price": 17500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.18",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "74.7074",
+      "floor": "25",
+      "price": 48800,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.18",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "59.7656",
+      "floor": "20",
+      "price": 39500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.18",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크1BL",
+      "area": "59.6236",
+      "floor": "12",
+      "price": 38100,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.17",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "84.9974",
+      "floor": "14",
+      "price": 66500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.17",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "84.8086",
+      "floor": "12",
+      "price": 55300,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.17",
+      "dong": "세교동",
+      "apt": "힐스테이트 평택2차",
+      "area": "73.55",
+      "floor": "25",
+      "price": 35600,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.17",
+      "dong": "동삭동",
+      "apt": "서재자이",
+      "area": "74.55",
+      "floor": "1",
+      "price": 26500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.16",
+      "dong": "세교동",
+      "apt": "힐스테이트 평택 1차",
+      "area": "84.87",
+      "floor": "5",
+      "price": 37400,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.15",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이2단지",
+      "area": "59.5153",
+      "floor": "5",
+      "price": 31500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.15",
+      "dong": "세교동",
+      "apt": "부영1",
+      "area": "59.94",
+      "floor": "6",
+      "price": 17100,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.14",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크1BL",
+      "area": "83.7111",
+      "floor": "6",
+      "price": 49300,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.14",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "74.9744",
+      "floor": "20",
+      "price": 47500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.14",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "74.9929",
+      "floor": "4",
+      "price": 44300,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.13",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "59.6236",
+      "floor": "9",
+      "price": 38800,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.13",
+      "dong": "세교동",
+      "apt": "청실보성",
+      "area": "134.671",
+      "floor": "14",
+      "price": 37100,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.12",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "59.9989",
+      "floor": "21",
+      "price": 50000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.12",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "59.9989",
+      "floor": "27",
+      "price": 48900,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.12",
+      "dong": "동삭동",
+      "apt": "지제역푸르지오엘리아츠",
+      "area": "84.2702",
+      "floor": "8",
+      "price": 48500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.12",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "74.9929",
+      "floor": "4",
+      "price": 44300,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.12",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "59.6236",
+      "floor": "18",
+      "price": 39000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.12",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "59.6236",
+      "floor": "7",
+      "price": 38300,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.12",
+      "dong": "동삭동",
+      "apt": "삼익사이버",
+      "area": "84.92",
+      "floor": "7",
+      "price": 22000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.11",
+      "dong": "지제동",
+      "apt": "지제역더샵센트럴시티",
+      "area": "64.9377",
+      "floor": "5",
+      "price": 82000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.11",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이3단지",
+      "area": "84.2757",
+      "floor": "13",
+      "price": 42700,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.10",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "84.9542",
+      "floor": "9",
+      "price": 67000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.10",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역퍼스티움",
+      "area": "84.727",
+      "floor": "27",
+      "price": 61900,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.10",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "74.9872",
+      "floor": "14",
+      "price": 56750,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.10",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "84.7982",
+      "floor": "9",
+      "price": 53000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.10",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "59.9989",
+      "floor": "13",
+      "price": 49700,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.10",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "59.8696",
+      "floor": "6",
+      "price": 46900,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.10",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크1BL",
+      "area": "74.9744",
+      "floor": "2",
+      "price": 37500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.10",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이1단지",
+      "area": "59.5153",
+      "floor": "2",
+      "price": 29000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.10",
+      "dong": "세교동",
+      "apt": "태영청솔",
+      "area": "59.915",
+      "floor": "7",
+      "price": 18000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.10",
+      "dong": "세교동",
+      "apt": "태영청솔",
+      "area": "59.915",
+      "floor": "4",
+      "price": 17300,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.09",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "74.9744",
+      "floor": "8",
+      "price": 47500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.08",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역퍼스티움",
+      "area": "84.93",
+      "floor": "26",
+      "price": 61000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.08",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이3단지",
+      "area": "84.2757",
+      "floor": "13",
+      "price": 44300,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.08",
+      "dong": "세교동",
+      "apt": "부영1",
+      "area": "59.94",
+      "floor": "15",
+      "price": 15000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.07",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "83.7111",
+      "floor": "19",
+      "price": 54500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.07",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "84.052",
+      "floor": "8",
+      "price": 53000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.06",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크1BL",
+      "area": "83.7111",
+      "floor": "9",
+      "price": 51000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.06",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이 4단지",
+      "area": "59.5152",
+      "floor": "25",
+      "price": 32000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.05",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "84.9974",
+      "floor": "27",
+      "price": 67800,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.05",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역퍼스티움",
+      "area": "84.727",
+      "floor": "23",
+      "price": 62500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.05",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "84.8086",
+      "floor": "21",
+      "price": 55000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.05",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "84.052",
+      "floor": "5",
+      "price": 52900,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.05",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이2단지",
+      "area": "72.6415",
+      "floor": "23",
+      "price": 35000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.05",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이3단지",
+      "area": "59.5152",
+      "floor": "5",
+      "price": 33600,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.05",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이2단지",
+      "area": "59.5153",
+      "floor": "23",
+      "price": 32000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.05",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이1단지",
+      "area": "59.5153",
+      "floor": "1",
+      "price": 27500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.04",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이3단지",
+      "area": "84.5568",
+      "floor": "19",
+      "price": 44000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.04",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이2단지",
+      "area": "84.5403",
+      "floor": "4",
+      "price": 39900,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.04",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이2단지",
+      "area": "59.5153",
+      "floor": "10",
+      "price": 33500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.03",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "74.9929",
+      "floor": "20",
+      "price": 51000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.03",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이2단지",
+      "area": "72.6415",
+      "floor": "7",
+      "price": 36000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.03",
+      "dong": "세교동",
+      "apt": "부영2",
+      "area": "84.9842",
+      "floor": "9",
+      "price": 24600,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.03",
+      "dong": "세교동",
+      "apt": "부영1",
+      "area": "49.98",
+      "floor": "13",
+      "price": 13600,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.02",
+      "dong": "지제동",
+      "apt": "지제역더샵센트럴시티",
+      "area": "115.5005",
+      "floor": "23",
+      "price": 105800,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.02",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "74.9929",
+      "floor": "1",
+      "price": 38700,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.02",
+      "dong": "세교동",
+      "apt": "힐스테이트 평택2차",
+      "area": "64.28",
+      "floor": "15",
+      "price": 31500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.02",
+      "dong": "세교동",
+      "apt": "부영2",
+      "area": "84.9842",
+      "floor": "4",
+      "price": 25000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.01",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "84.9974",
+      "floor": "4",
+      "price": 62000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.01",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이3단지",
+      "area": "84.2757",
+      "floor": "22",
+      "price": 45750,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.01",
+      "dong": "세교동",
+      "apt": "부영1",
+      "area": "59.94",
+      "floor": "2",
+      "price": 14600,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.30",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "59.9989",
+      "floor": "10",
+      "price": 50000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.30",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "59.7656",
+      "floor": "22",
+      "price": 42200,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.30",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "59.5302",
+      "floor": "10",
+      "price": 42000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.30",
+      "dong": "세교동",
+      "apt": "힐스테이트 평택2차",
+      "area": "64.28",
+      "floor": "11",
+      "price": 31000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.30",
+      "dong": "세교동",
+      "apt": "부영1",
+      "area": "59.94",
+      "floor": "2",
+      "price": 14750,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.29",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "84.9974",
+      "floor": "22",
+      "price": 67000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.29",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역퍼스티움",
+      "area": "84.727",
+      "floor": "15",
+      "price": 63500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.29",
+      "dong": "세교동",
+      "apt": "힐스테이트 평택2차",
+      "area": "84.87",
+      "floor": "20",
+      "price": 37900,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.29",
+      "dong": "세교동",
+      "apt": "힐스테이트 평택 1차",
+      "area": "84.87",
+      "floor": "9",
+      "price": 37700,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.29",
+      "dong": "세교동",
+      "apt": "힐스테이트 평택2차",
+      "area": "64.28",
+      "floor": "9",
+      "price": 31700,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.28",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역퍼스티움",
+      "area": "84.727",
+      "floor": "19",
+      "price": 64000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.28",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역퍼스티움",
+      "area": "84.727",
+      "floor": "23",
+      "price": 63750,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.28",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이3단지",
+      "area": "84.2757",
+      "floor": "2",
+      "price": 44000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.28",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "59.5302",
+      "floor": "7",
+      "price": 40000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.28",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이 5단지",
+      "area": "75.7115",
+      "floor": "23",
+      "price": 36500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.28",
+      "dong": "세교동",
+      "apt": "부영1",
+      "area": "59.94",
+      "floor": "7",
+      "price": 15800,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.27",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "84.9542",
+      "floor": "6",
+      "price": 63200,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.27",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이3단지",
+      "area": "84.2757",
+      "floor": "13",
+      "price": 45000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.27",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이2단지",
+      "area": "84.5403",
+      "floor": "14",
+      "price": 41000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.27",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이 5단지",
+      "area": "72.6417",
+      "floor": "9",
+      "price": 38700,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.26",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "74.9744",
+      "floor": "4",
+      "price": 45000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.26",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "59.7656",
+      "floor": "9",
+      "price": 39000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.26",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이3단지",
+      "area": "59.5152",
+      "floor": "14",
+      "price": 34700,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.26",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이2단지",
+      "area": "59.5153",
+      "floor": "4",
+      "price": 31000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.25",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "74.9929",
+      "floor": "13",
+      "price": 47000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.25",
+      "dong": "세교동",
+      "apt": "힐스테이트 평택 1차",
+      "area": "64.97",
+      "floor": "13",
+      "price": 31000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.25",
+      "dong": "칠원동",
+      "apt": "동광",
+      "area": "59.854",
+      "floor": "2",
+      "price": 15200,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.24",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "84.9542",
+      "floor": "6",
+      "price": 65500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.24",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "84.9974",
+      "floor": "18",
+      "price": 63000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.24",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "83.7111",
+      "floor": "5",
+      "price": 51000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.24",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "59.6236",
+      "floor": "2",
+      "price": 34500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.24",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이 4단지",
+      "area": "59.5152",
+      "floor": "27",
+      "price": 32900,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.24",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이2단지",
+      "area": "59.5153",
+      "floor": "11",
+      "price": 31000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.24",
+      "dong": "동삭동",
+      "apt": "서재자이",
+      "area": "84.95",
+      "floor": "1",
+      "price": 28000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.23",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "84.9974",
+      "floor": "22",
+      "price": 70000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.23",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "74.9744",
+      "floor": "23",
+      "price": 48300,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.23",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역퍼스티움",
+      "area": "59.85",
+      "floor": "14",
+      "price": 47000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.23",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크3BL",
+      "area": "83.7111",
+      "floor": "11",
+      "price": 43500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.23",
+      "dong": "세교동",
+      "apt": "힐스테이트 평택 1차",
+      "area": "73.55",
+      "floor": "3",
+      "price": 32900,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.22",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이3단지",
+      "area": "84.2757",
+      "floor": "7",
+      "price": 43000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.22",
+      "dong": "세교동",
+      "apt": "부영1",
+      "area": "59.94",
+      "floor": "3",
+      "price": 14000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.21",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "84.9974",
+      "floor": "7",
+      "price": 65000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.21",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "59.5302",
+      "floor": "23",
+      "price": 41500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.21",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "59.5302",
+      "floor": "19",
+      "price": 41000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.21",
+      "dong": "세교동",
+      "apt": "힐스테이트평택3차(3-1블록)",
+      "area": "73.42",
+      "floor": "2",
+      "price": 31000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.21",
+      "dong": "동삭동",
+      "apt": "이안",
+      "area": "84.87",
+      "floor": "12",
+      "price": 26000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.20",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "74.9744",
+      "floor": "4",
+      "price": 44500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.20",
+      "dong": "동삭동",
+      "apt": "현대",
+      "area": "84.98",
+      "floor": "10",
+      "price": 20425,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.20",
+      "dong": "세교동",
+      "apt": "태영청솔",
+      "area": "59.915",
+      "floor": "13",
+      "price": 17900,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.19",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "74.9872",
+      "floor": "9",
+      "price": 58500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.19",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "59.5302",
+      "floor": "18",
+      "price": 39200,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.19",
+      "dong": "세교동",
+      "apt": "태영청솔",
+      "area": "59.915",
+      "floor": "2",
+      "price": 19900,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.19",
+      "dong": "칠원동",
+      "apt": "동광",
+      "area": "59.854",
+      "floor": "8",
+      "price": 15500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.18",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "74.9872",
+      "floor": "6",
+      "price": 52000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.18",
+      "dong": "동삭동",
+      "apt": "평택지제역자이",
+      "area": "84.9807",
+      "floor": "22",
+      "price": 47000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.18",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "59.7656",
+      "floor": "24",
+      "price": 42000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.18",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이3단지",
+      "area": "72.6417",
+      "floor": "17",
+      "price": 38500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.17",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "84.9974",
+      "floor": "12",
+      "price": 67800,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.17",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "84.7982",
+      "floor": "5",
+      "price": 53000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.17",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크1BL",
+      "area": "74.9929",
+      "floor": "2",
+      "price": 40000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.17",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이 5단지",
+      "area": "59.5152",
+      "floor": "23",
+      "price": 26000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.17",
+      "dong": "세교동",
+      "apt": "개나리",
+      "area": "59.95",
+      "floor": "10",
+      "price": 18000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.16",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "74.9872",
+      "floor": "4",
+      "price": 52800,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.16",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "74.7074",
+      "floor": "15",
+      "price": 47000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.16",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크1BL",
+      "area": "74.9929",
+      "floor": "24",
+      "price": 45500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.16",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "59.7656",
+      "floor": "10",
+      "price": 38000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.16",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이1단지",
+      "area": "72.6415",
+      "floor": "22",
+      "price": 36000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.16",
+      "dong": "세교동",
+      "apt": "현대향촌",
+      "area": "84.95",
+      "floor": "2",
+      "price": 22000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.15",
+      "dong": "지제동",
+      "apt": "지제역더샵센트럴시티",
+      "area": "64.9377",
+      "floor": "12",
+      "price": 78000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.15",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역퍼스티움",
+      "area": "84.727",
+      "floor": "16",
+      "price": 63000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.15",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "59.9989",
+      "floor": "3",
+      "price": 45800,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.15",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이3단지",
+      "area": "59.5152",
+      "floor": "2",
+      "price": 32000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.15",
+      "dong": "세교동",
+      "apt": "청실보성",
+      "area": "134.671",
+      "floor": "4",
+      "price": 28000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "지제동",
+      "apt": "지제역더샵센트럴시티",
+      "area": "115.5005",
+      "floor": "18",
+      "price": 108000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "84.7982",
+      "floor": "9",
+      "price": 54000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크1BL",
+      "area": "83.7111",
+      "floor": "18",
+      "price": 51000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "83.7111",
+      "floor": "2",
+      "price": 51000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "59.8696",
+      "floor": "23",
+      "price": 49000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "세교동",
+      "apt": "힐스테이트평택3차(3-1블록)",
+      "area": "84.87",
+      "floor": "13",
+      "price": 43000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이3단지",
+      "area": "84.2757",
+      "floor": "4",
+      "price": 41000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "세교동",
+      "apt": "힐스테이트 평택 1차",
+      "area": "73.55",
+      "floor": "14",
+      "price": 35000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "세교동",
+      "apt": "힐스테이트평택3차(3-1블록)",
+      "area": "73.42",
+      "floor": "14",
+      "price": 33800,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크3BL",
+      "area": "59.7656",
+      "floor": "6",
+      "price": 33300,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "세교동",
+      "apt": "우성꿈그린",
+      "area": "84.97",
+      "floor": "10",
+      "price": 22000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.13",
+      "dong": "세교동",
+      "apt": "힐스테이트평택3차(3-1블록)",
+      "area": "84.87",
+      "floor": "25",
+      "price": 42000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.13",
+      "dong": "세교동",
+      "apt": "개나리",
+      "area": "59.95",
+      "floor": "7",
+      "price": 16900,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.13",
+      "dong": "세교동",
+      "apt": "부영1",
+      "area": "49.98",
+      "floor": "15",
+      "price": 13700,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.12",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역퍼스티움",
+      "area": "84.727",
+      "floor": "22",
+      "price": 61000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.12",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "74.7074",
+      "floor": "24",
+      "price": 47900,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.12",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "74.7074",
+      "floor": "5",
+      "price": 46000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.12",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "74.9929",
+      "floor": "4",
+      "price": 45300,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.12",
+      "dong": "세교동",
+      "apt": "힐스테이트평택3차(3-1블록)",
+      "area": "64.28",
+      "floor": "21",
+      "price": 32500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.12",
+      "dong": "세교동",
+      "apt": "부영1",
+      "area": "49.98",
+      "floor": "10",
+      "price": 14200,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.11",
+      "dong": "지제동",
+      "apt": "지제역더샵센트럴시티",
+      "area": "84.9206",
+      "floor": "6",
+      "price": 94000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.11",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "74.7074",
+      "floor": "15",
+      "price": 48000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.11",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이3단지",
+      "area": "84.2757",
+      "floor": "6",
+      "price": 43500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.11",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "74.9744",
+      "floor": "11",
+      "price": 43500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.11",
+      "dong": "세교동",
+      "apt": "힐스테이트 평택 1차",
+      "area": "73.42",
+      "floor": "21",
+      "price": 33700,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.11",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이 4단지",
+      "area": "59.5152",
+      "floor": "10",
+      "price": 32650,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.11",
+      "dong": "세교동",
+      "apt": "부영2",
+      "area": "84.9842",
+      "floor": "8",
+      "price": 25150,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.11",
+      "dong": "칠원동",
+      "apt": "동광",
+      "area": "59.854",
+      "floor": "2",
+      "price": 15200,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.10",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "84.9542",
+      "floor": "26",
+      "price": 61000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.10",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크1BL",
+      "area": "59.7656",
+      "floor": "19",
+      "price": 39300,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.10",
+      "dong": "세교동",
+      "apt": "힐스테이트 평택 1차",
+      "area": "84.87",
+      "floor": "5",
+      "price": 37300,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.09",
+      "dong": "지제동",
+      "apt": "지제역더샵센트럴시티",
+      "area": "84.9264",
+      "floor": "4",
+      "price": 85000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.09",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "59.8696",
+      "floor": "23",
+      "price": 49500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.09",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역퍼스티움",
+      "area": "59.85",
+      "floor": "26",
+      "price": 43300,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.09",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이 4단지",
+      "area": "84.5289",
+      "floor": "7",
+      "price": 40500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.09",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "59.7656",
+      "floor": "13",
+      "price": 39500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.09",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "59.6236",
+      "floor": "23",
+      "price": 37800,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.09",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "59.6236",
+      "floor": "5",
+      "price": 36800,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.09",
+      "dong": "동삭동",
+      "apt": "삼익사이버",
+      "area": "59.99",
+      "floor": "12",
+      "price": 18000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.09",
+      "dong": "세교동",
+      "apt": "개나리",
+      "area": "59.95",
+      "floor": "13",
+      "price": 15300,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.08",
+      "dong": "동삭동",
+      "apt": "평택지제역자이",
+      "area": "84.9807",
+      "floor": "12",
+      "price": 78700,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.08",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "84.9542",
+      "floor": "16",
+      "price": 66000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.08",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역퍼스티움",
+      "area": "84.727",
+      "floor": "8",
+      "price": 60000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.08",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "74.9872",
+      "floor": "13",
+      "price": 59000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.08",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "74.9872",
+      "floor": "12",
+      "price": 54800,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.08",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "84.052",
+      "floor": "21",
+      "price": 54000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.08",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "74.9929",
+      "floor": "23",
+      "price": 48200,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.08",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "84.7982",
+      "floor": "2",
+      "price": 48000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.08",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역퍼스티움",
+      "area": "59.956",
+      "floor": "22",
+      "price": 46800,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.08",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역퍼스티움",
+      "area": "59.85",
+      "floor": "10",
+      "price": 46000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.08",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역",
+      "area": "59.9989",
+      "floor": "2",
+      "price": 44800,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.08",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크1BL",
+      "area": "59.6236",
+      "floor": "7",
+      "price": 36700,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.08",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이1단지",
+      "area": "59.5153",
+      "floor": "20",
+      "price": 33800,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.07",
+      "dong": "지제동",
+      "apt": "지제역더샵센트럴시티",
+      "area": "84.9264",
+      "floor": "11",
+      "price": 92000,
+      "is_dongmun": false,
+      "is_target": true
+    }
+  ],
   "news": [
     {
-      "title": "경기도 새해 정책 확 바뀐다…복지·교통 지원 확대",
-      "link": "https://www.viva100.com/article/20261227500008",
-      "pubDate": "2026-12-27 08:30"
+      "title": "보증금 12.5억 그대로인데…월세로 연 1680만원 더 낸다 [이송렬의 부동...",
+      "link": "https://www.hankyung.com/article/2026122496166",
+      "pubDate": "2026-12-27 13:01"
     },
     {
-      "title": "경기도, 2027년 달라지는 생활정책…돌봄부터 교통·주거까지 민생 지원...",
-      "link": "http://www.beyondpost.co.kr/view.php?ud=2026122707580987554c878f8fa1_30",
-      "pubDate": "2026-12-27 08:20"
+      "title": "보일러·에어컨의 종말? 히트펌프 혁명…문제는 설치비",
+      "link": "http://www.4th.kr/news/articleView.html?idxno=2124976",
+      "pubDate": "2026-12-27 12:46"
     },
     {
-      "title": "경기도, 2027년 달라지는 행정제도·정책은…복지·교통·부동산 지원 등...",
-      "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449259",
-      "pubDate": "2026-12-27 08:08"
+      "title": "2027년 달라지는 경기도 생활정책…돌봄 확대·주거안전 강화",
+      "link": "https://www.m-economynews.com/news/article.html?no=74842",
+      "pubDate": "2026-12-27 12:34"
     },
     {
       "title": "[인사] 우리금융그룹",
-      "link": "https://www.dailian.co.kr/news/view/1732250/?sc=Naver",
-      "pubDate": "2026-12-27 07:01"
+      "link": "https://www.delighti.co.kr/news/articleView.html?idxno=127416",
+      "pubDate": "2026-12-27 12:00"
     },
     {
-      "title": "경기도, 새해 '언제나 어린이집' 확충…취약층 의료 지원도 확대",
-      "link": "https://www.yna.co.kr/view/AKR20261224157000061?input=1195m",
-      "pubDate": "2026-12-27 07:00"
+      "title": "경기 안심 부동산·경기 기후보장 등 확대···새해 달라지는 경기도 정...",
+      "link": "https://www.khan.co.kr/article/202612271131001",
+      "pubDate": "2026-12-27 11:31"
     },
     {
-      "title": "“월세만 6000만원? 차라리 집 산다”…한국 사는 중국인들, 대림동 대신...",
-      "link": "https://www.sedaily.com/article/20131210?ref=naver",
-      "pubDate": "2026-12-27 06:53"
+      "title": "경기도, AI 부동산 권리분석 '전세+월세·매매도'",
+      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010469",
+      "pubDate": "2026-12-27 10:48"
+    },
+    {
+      "title": "청년수당 늘고 교통비 돌려받고…새해 경기도 생활혜택 달라진다",
+      "link": "https://www.news1.kr/local/gyeonggi/6399313",
+      "pubDate": "2026-12-27 10:36"
+    },
+    {
+      "title": "추미애 '경기도호' 첫 6개월…빛난 정치 역량, 시험대 오른 행정 리더십",
+      "link": "https://www.kpinews.kr/newsView/1065574997178416",
+      "pubDate": "2026-12-27 10:36"
+    },
+    {
+      "title": "[경기도 소식] 2027년부터 복지·교통·부동산 정책 손질 등",
+      "link": "https://www.betanews.net/article/view/beta202612270011",
+      "pubDate": "2026-12-27 10:34"
+    },
+    {
+      "title": "새해 경기도, 돌봄 늘리고 교통·주거 부담 던다",
+      "link": "https://www.sidae.com/article/2026122708474951494",
+      "pubDate": "2026-12-27 10:16"
+    },
+    {
+      "title": "2027년 달라지는 경기도 정책…청년기본소득·긴급돌봄 확대, 교통비 부...",
+      "link": "https://www.kizmom.com/news/articleView.html?idxno=114910",
+      "pubDate": "2026-12-27 10:14"
+    },
+    {
+      "title": "경기도,‘안심 부동산’ AI 권리분석 확대... 기후보장금 15→20만 원",
+      "link": "https://www.sportsseoul.com/news/read/1658898?ref=naver",
+      "pubDate": "2026-12-27 09:35"
+    },
+    {
+      "title": "경기도, 2027년 달라지는 생활정책…복지·교통 지원 확대",
+      "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1110901",
+      "pubDate": "2026-12-27 09:30"
+    },
+    {
+      "title": "'하루 2만명, 일당 30만~50만'…호남반도체 특수 기대",
+      "link": "https://www.newsis.com/view/NISX20261227_0003924548",
+      "pubDate": "2026-12-27 09:08"
+    },
+    {
+      "title": "경기도, '언제나 어린이집' 20곳으로 확대… 자립준비청년 자립응원비 ...",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2035424",
+      "pubDate": "2026-12-27 08:42"
     },
     {
       "title": "[오늘의 아시아] 미중 무역휴전 6개월 연장·일본 역대 최대 방위예산·...",
@@ -45,16 +3100,6 @@
       "pubDate": "2026-12-27 00:24"
     },
     {
-      "title": "우리금융그룹 인사… 우리은행 소속장 110명 승진·367명 전보",
-      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088530",
-      "pubDate": "2026-12-26 23:28"
-    },
-    {
-      "title": "[인사] 우리금융지주・우리은행",
-      "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=262242",
-      "pubDate": "2026-12-26 21:58"
-    },
-    {
       "title": "“비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 하자 봤더...",
       "link": "https://www.mk.co.kr/article/12243191",
       "pubDate": "2026-12-26 15:26"
@@ -63,16 +3108,6 @@
       "title": "평택시, 아파트 관리 투명성과 근무환경 개선한 두 단지 표창",
       "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726822",
       "pubDate": "2026-12-26 12:29"
-    },
-    {
-      "title": "산은, 생산적 금융 440조로 키운다…첨단산업에 9개월간 24.6조",
-      "link": "https://www.etnews.com/20261223000117",
-      "pubDate": "2026-12-26 12:01"
-    },
-    {
-      "title": "[인사] 우리금융지주·우리은행",
-      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372910",
-      "pubDate": "2026-12-26 11:00"
     },
     {
       "title": "[기자수첩] '성탄절에 떠난 세 남매'…아이들의 생명을 지켜줄 사회는 ...",
@@ -120,21 +3155,6 @@
       "pubDate": "2026-12-25 09:00"
     },
     {
-      "title": "HS화성, '천안역 파크드림 리센트' 26일 견본주택 개관",
-      "link": "http://www.koreastocknews.com/news/articleView.html?idxno=123038",
-      "pubDate": "2026-12-25 09:00"
-    },
-    {
-      "title": "집 앞 대형 공원에 청약 경쟁률 51대 1…'공세권' 아파트 인기",
-      "link": "https://www.dailian.co.kr/news/view/1731302/?sc=Naver",
-      "pubDate": "2026-12-25 07:06"
-    },
-    {
-      "title": "공사 일감부터 꽃 한 송이까지…평택시, 지역경제 살리기 행정력 집중",
-      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726023",
-      "pubDate": "2026-12-25 06:30"
-    },
-    {
       "title": "임실군, 지적재조사 6개 지구 선정…1,270필지 2028년까지 추진",
       "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792552",
       "pubDate": "2026-12-24 17:50"
@@ -143,16 +3163,6 @@
       "title": "탄핵 규탄 행진 앞, 침묵한 청와대와 편승한 국힘",
       "link": "https://newscham.net/130353/",
       "pubDate": "2026-12-24 16:42"
-    },
-    {
-      "title": "평택 칠원동에 3996세대 주거단지 조성 추진…대우산업개발 사업 참여",
-      "link": "https://www.kgnews.co.kr/news/article.html?no=925116",
-      "pubDate": "2026-12-24 16:14"
-    },
-    {
-      "title": "[오늘의 신문] 대학생·시민 8,500명 국회 집결·공공기관 174곳 지방 이...",
-      "link": "http://kor.theasian.asia/archives/427026",
-      "pubDate": "2026-12-24 08:14"
     }
   ]
 }
