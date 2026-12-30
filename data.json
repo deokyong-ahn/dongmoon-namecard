@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.29 11:55",
+  "updated_at": "12.30 10:18",
   "month_label": "2026.07~12 기준",
   "top_deal": {
     "date": "2026.07.18",
@@ -12,6 +12,16 @@
     "is_target": true
   },
   "deals": [
+    {
+      "date": "2026.12.25",
+      "dong": "칠원동",
+      "apt": "동문디이스트 3단지",
+      "area": "74.766",
+      "floor": "20",
+      "price": 33200,
+      "is_dongmun": true,
+      "is_target": true
+    },
     {
       "date": "2026.12.21",
       "dong": "칠원동",
@@ -549,226 +559,6 @@
       "area": "84.9366",
       "floor": "2",
       "price": 40000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.30",
-      "dong": "칠원동",
-      "apt": "동문디이스트 5단지",
-      "area": "84.9942",
-      "floor": "2",
-      "price": 40000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.30",
-      "dong": "칠원동",
-      "apt": "동문디이스트 3단지",
-      "area": "74.766",
-      "floor": "6",
-      "price": 32500,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.28",
-      "dong": "칠원동",
-      "apt": "동문디이스트 4단지",
-      "area": "59.7109",
-      "floor": "8",
-      "price": 26000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.27",
-      "dong": "칠원동",
-      "apt": "동문디이스트 4단지",
-      "area": "59.7056",
-      "floor": "13",
-      "price": 26500,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.23",
-      "dong": "칠원동",
-      "apt": "동문디이스트 3단지",
-      "area": "74.766",
-      "floor": "6",
-      "price": 30300,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.19",
-      "dong": "칠원동",
-      "apt": "동문디이스트 2단지",
-      "area": "84.9718",
-      "floor": "23",
-      "price": 32300,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.19",
-      "dong": "칠원동",
-      "apt": "동문디이스트 1단지",
-      "area": "74.766",
-      "floor": "21",
-      "price": 30000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.18",
-      "dong": "칠원동",
-      "apt": "동문디이스트 1단지",
-      "area": "59.7056",
-      "floor": "5",
-      "price": 26500,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.17",
-      "dong": "칠원동",
-      "apt": "동문디이스트 4단지",
-      "area": "73.4148",
-      "floor": "25",
-      "price": 29000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.16",
-      "dong": "칠원동",
-      "apt": "동문디이스트 2단지",
-      "area": "74.766",
-      "floor": "5",
-      "price": 30700,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.16",
-      "dong": "칠원동",
-      "apt": "동문디이스트 4단지",
-      "area": "73.4148",
-      "floor": "13",
-      "price": 28500,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.14",
-      "dong": "칠원동",
-      "apt": "동문디이스트 3단지",
-      "area": "59.7056",
-      "floor": "25",
-      "price": 27000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.13",
-      "dong": "칠원동",
-      "apt": "동문디이스트 3단지",
-      "area": "74.766",
-      "floor": "20",
-      "price": 32000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.12",
-      "dong": "칠원동",
-      "apt": "동문디이스트 2단지",
-      "area": "84.9718",
-      "floor": "8",
-      "price": 32000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.10",
-      "dong": "칠원동",
-      "apt": "동문디이스트 3단지",
-      "area": "74.766",
-      "floor": "15",
-      "price": 32500,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.09",
-      "dong": "칠원동",
-      "apt": "동문디이스트 3단지",
-      "area": "74.766",
-      "floor": "27",
-      "price": 31900,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.09",
-      "dong": "칠원동",
-      "apt": "동문디이스트 2단지",
-      "area": "59.7056",
-      "floor": "10",
-      "price": 27000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.07",
-      "dong": "칠원동",
-      "apt": "동문디이스트 3단지",
-      "area": "59.7056",
-      "floor": "25",
-      "price": 28000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.03",
-      "dong": "칠원동",
-      "apt": "동문디이스트 1단지",
-      "area": "59.7056",
-      "floor": "6",
-      "price": 26900,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.02",
-      "dong": "칠원동",
-      "apt": "동문디이스트 3단지",
-      "area": "59.9701",
-      "floor": "20",
-      "price": 28000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.01",
-      "dong": "칠원동",
-      "apt": "동문디이스트 4단지",
-      "area": "84.9718",
-      "floor": "23",
-      "price": 34000,
-      "is_dongmun": true,
-      "is_target": true
-    },
-    {
-      "date": "2026.09.01",
-      "dong": "칠원동",
-      "apt": "동문디이스트 1단지",
-      "area": "84.9718",
-      "floor": "7",
-      "price": 33500,
       "is_dongmun": true,
       "is_target": true
     },
@@ -1417,6 +1207,16 @@
       "dong": "세교동",
       "apt": "태영청솔",
       "area": "59.915",
+      "floor": "6",
+      "price": 16700,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.23",
+      "dong": "세교동",
+      "apt": "태영청솔",
+      "area": "59.915",
       "floor": "14",
       "price": 16700,
       "is_dongmun": false,
@@ -1589,6 +1389,16 @@
       "area": "73.55",
       "floor": "25",
       "price": 35600,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.12.17",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크3BL",
+      "area": "59.6236",
+      "floor": "11",
+      "price": 32000,
       "is_dongmun": false,
       "is_target": true
     },
@@ -3011,9 +2821,319 @@
       "price": 33800,
       "is_dongmun": false,
       "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크3BL",
+      "area": "59.7656",
+      "floor": "6",
+      "price": 33300,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.14",
+      "dong": "세교동",
+      "apt": "우성꿈그린",
+      "area": "84.97",
+      "floor": "10",
+      "price": 22000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.13",
+      "dong": "세교동",
+      "apt": "힐스테이트평택3차(3-1블록)",
+      "area": "84.87",
+      "floor": "25",
+      "price": 42000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.13",
+      "dong": "세교동",
+      "apt": "개나리",
+      "area": "59.95",
+      "floor": "7",
+      "price": 16900,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.13",
+      "dong": "세교동",
+      "apt": "부영1",
+      "area": "49.98",
+      "floor": "15",
+      "price": 13700,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.12",
+      "dong": "동삭동",
+      "apt": "힐스테이트지제역퍼스티움",
+      "area": "84.727",
+      "floor": "22",
+      "price": 61000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.12",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "74.7074",
+      "floor": "24",
+      "price": 47900,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.12",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "74.7074",
+      "floor": "5",
+      "price": 46000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.12",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "74.9929",
+      "floor": "4",
+      "price": 45300,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.12",
+      "dong": "세교동",
+      "apt": "힐스테이트평택3차(3-1블록)",
+      "area": "64.28",
+      "floor": "21",
+      "price": 32500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.12",
+      "dong": "세교동",
+      "apt": "부영1",
+      "area": "49.98",
+      "floor": "10",
+      "price": 14200,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.11",
+      "dong": "지제동",
+      "apt": "지제역더샵센트럴시티",
+      "area": "84.9206",
+      "floor": "6",
+      "price": 94000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.11",
+      "dong": "동삭동",
+      "apt": "e편한세상지제역",
+      "area": "74.7074",
+      "floor": "15",
+      "price": 48000,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.11",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이3단지",
+      "area": "84.2757",
+      "floor": "6",
+      "price": 43500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.11",
+      "dong": "동삭동",
+      "apt": "더샵지제역센트럴파크2BL",
+      "area": "74.9744",
+      "floor": "11",
+      "price": 43500,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.11",
+      "dong": "세교동",
+      "apt": "힐스테이트 평택 1차",
+      "area": "73.42",
+      "floor": "21",
+      "price": 33700,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.11",
+      "dong": "동삭동",
+      "apt": "평택센트럴자이 4단지",
+      "area": "59.5152",
+      "floor": "10",
+      "price": 32650,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.11",
+      "dong": "세교동",
+      "apt": "부영2",
+      "area": "84.9842",
+      "floor": "8",
+      "price": 25150,
+      "is_dongmun": false,
+      "is_target": true
+    },
+    {
+      "date": "2026.11.11",
+      "dong": "칠원동",
+      "apt": "동광",
+      "area": "59.854",
+      "floor": "2",
+      "price": 15200,
+      "is_dongmun": false,
+      "is_target": true
     }
   ],
   "news": [
+    {
+      "title": "롤러코스터 탄 2026…사진으로 돌아보는 한 해上[노컷한컷]",
+      "link": "https://www.nocutnews.co.kr/news/6628755?utm_source=naver&utm_medium=article&utm_campaign=20261230090026",
+      "pubDate": "2026-12-30 09:01"
+    },
+    {
+      "title": "용산 아파트 화재·중랑구 망우동 화재… 밤사이 2명 숨지고 소방관 2도...",
+      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089112",
+      "pubDate": "2026-12-30 08:36"
+    },
+    {
+      "title": "삼성·LG 난방시장 공략에…귀뚜라미·경동나비엔 '다른 승부수'",
+      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439810",
+      "pubDate": "2026-12-30 07:00"
+    },
+    {
+      "title": "[재정정책 심층분석(1)] 128조원 적립하는 이재명 정부, 저소득층 전세...",
+      "link": "https://www.news2day.co.kr/article/20261229500317",
+      "pubDate": "2026-12-30 06:44"
+    },
+    {
+      "title": "‘장기 불황’ 벗어나 호실적 노리는 건설사…‘복합 인프라 투자’ 노...",
+      "link": "https://www.kukinews.com/article/view/kuk202612290189?mtm_campaign=naver",
+      "pubDate": "2026-12-30 06:02"
+    },
+    {
+      "title": "동탄 집값 올해 31.6% 뛰었다… 매매·전세 상승률 전국 1위",
+      "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/30/SV7FE7TNNREBBFHUMRAIJ3HASI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "pubDate": "2026-12-30 06:01"
+    },
+    {
+      "title": "서장훈의 이웃집 백만장자, 5천 원 햄버거로 건물 24채 일군 송두학… ...",
+      "link": "https://www.lecturernews.com/news/articleView.html?idxno=216086",
+      "pubDate": "2026-12-30 05:50"
+    },
+    {
+      "title": "올해 용달차가 가장 많이 향한 동네는 코엑스 있는 '삼성1동'",
+      "link": "https://www.electimes.com/news/articleView.html?idxno=376776",
+      "pubDate": "2026-12-30 02:10"
+    },
+    {
+      "title": "한미동맹, 누가 더 아쉬울까 : 트럼프가 주한미군 철수를 외치는 이유",
+      "link": "http://www.ddanzi.com/902637149",
+      "pubDate": "2026-12-29 18:26"
+    },
+    {
+      "title": "대출·청약 규제에 비규제지역으로 몰리는 수요",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899472",
+      "pubDate": "2026-12-29 16:58"
+    },
+    {
+      "title": "[포커스-'기형적 도시' 위기 고덕국제신도시②] \"LH, 비리와 무능의 고리...",
+      "link": "http://www.srtimes.kr/news/articleView.html?idxno=221574",
+      "pubDate": "2026-12-29 16:28"
+    },
+    {
+      "title": "용달차 몰리는 동네 어디일까...1위는 코엑스 품은 '삼성1동'",
+      "link": "https://www.livebiz.today/news/articleView.html?idxno=208174",
+      "pubDate": "2026-12-29 15:58"
+    },
+    {
+      "title": "[2027 정시/오산대학교] 교육 혁신을 학생 성장으로… 현장과 함께 미래...",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603096",
+      "pubDate": "2026-12-29 15:46"
+    },
+    {
+      "title": "수도권 비규제지역 청약 급증···'평택 고덕 우미린' 분양",
+      "link": "http://www.finomy.com/news/articleView.html?idxno=271340",
+      "pubDate": "2026-12-29 15:38"
+    },
+    {
+      "title": "규제지역 확대에 수도권 주택시장 풍선효과",
+      "link": "https://theviewers.co.kr/View.aspx?No=4378625",
+      "pubDate": "2026-12-29 15:36"
+    },
+    {
+      "title": "규제지역 확대에 주택 마련 문턱 커져... 비규제지역 분양단지 주목",
+      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892355",
+      "pubDate": "2026-12-29 15:16"
+    },
+    {
+      "title": "규제지역 확대에 내 집 마련 문턱 높아져… 수도권 비규제지역 분양시장...",
+      "link": "https://edu.donga.com/news/articleView.html?idxno=114703",
+      "pubDate": "2026-12-29 15:08"
+    },
+    {
+      "title": "규제지역 확대 속 비규제 분양 단지 관심…평택·양주·김포 공급",
+      "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=7465",
+      "pubDate": "2026-12-29 15:00"
+    },
+    {
+      "title": "올해 용달차가 가장 많이 간 곳 코엑스·백화점 있는 ‘삼성1동’",
+      "link": "https://m.skyedaily.com/news_view.html?ID=316944",
+      "pubDate": "2026-12-29 14:40"
+    },
+    {
+      "title": "서울·경기 40곳 꽉 막혔는데…청약 136% 폭주한 지역은 어디?",
+      "link": "https://www.mk.co.kr/article/12245011",
+      "pubDate": "2026-12-29 14:23"
+    },
+    {
+      "title": "[丙午年 건설사 결산①] 대형 건설사 달라진 성장 공식 \"외형보다 내실...",
+      "link": "http://www.newsprime.co.kr/news/article.html?no=761120",
+      "pubDate": "2026-12-29 14:22"
+    },
+    {
+      "title": "올해 용달차 가장 많이 찾은 곳 '삼성1동'",
+      "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94803",
+      "pubDate": "2026-12-29 13:48"
+    },
+    {
+      "title": "민선 9기 경기도 첫해 결산…교통망 확충·주거 안정 '가시적 성과'",
+      "link": "https://www.eroun.net/news/articleView.html?idxno=100890",
+      "pubDate": "2026-12-29 13:22"
+    },
+    {
+      "title": "서울 서부선 공공 주도로 전환…고양은평선 직결은?",
+      "link": "http://www.mygoyang.com/news/articleView.html?idxno=91890",
+      "pubDate": "2026-12-29 12:14"
+    },
     {
       "title": "삼성전자, 배당수익률로 보나 시세 차익으로 보나 2027년 유망 상품으로...",
       "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=75219",
@@ -3025,44 +3145,9 @@
       "pubDate": "2026-12-29 11:08"
     },
     {
-      "title": "“2호선 김포까지, 8호선 의정부까지” 230조 들여 전국 철도망 바꾼다...",
-      "link": "https://biz.heraldcorp.com/article/10982682?ref=naver",
-      "pubDate": "2026-12-29 11:03"
-    },
-    {
-      "title": "위기의 대동 ‘운명의 1주일’…어음은 부도·협력사 피해는 3천억 추산...",
-      "link": "https://biz.heraldcorp.com/article/10982453?ref=naver",
-      "pubDate": "2026-12-29 11:01"
-    },
-    {
-      "title": "2027년 새해, 경기도 생활정책 이렇게 달라진다",
-      "link": "https://www.siminsori.com/news/articleView.html?idxno=403002",
-      "pubDate": "2026-12-29 10:48"
-    },
-    {
-      "title": "\"좋은 시설 있어도 학교와 연결 안 돼\"…경기도 청소년 정책의 과제",
-      "link": "https://news.ifm.kr/news/articleView.html?idxno=488583",
-      "pubDate": "2026-12-29 10:08"
-    },
-    {
-      "title": "[2026 건설ㆍ부동산 10대 판결] 재개발구역 공영주차장도 일반재산이면...",
-      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281021102210953",
-      "pubDate": "2026-12-29 10:02"
-    },
-    {
-      "title": "햄버거 팔아 '24채 건물주'…서장훈 \"이해되는 맛\" [백만장자]",
-      "link": "https://www.mydaily.co.kr/page/view/2026122909271485470",
-      "pubDate": "2026-12-29 09:40"
-    },
-    {
       "title": "[단독] 평택시장 명의 고시문, 달력에도 없는 준공일에 땅 면적까지 '엉...",
       "link": "https://www.kmaeil.com/news/articleView.html?idxno=663620",
       "pubDate": "2026-12-29 09:22"
-    },
-    {
-      "title": "[생산적금융 1년]은행도 반도체에 곳간 열었다…어디에 돈 댔나",
-      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451621",
-      "pubDate": "2026-12-29 09:12"
     },
     {
       "title": "용달차 20만 건으로 본 도시의 경제지도…센디, 운송 도착지 1위 삼성1동...",
@@ -3075,94 +3160,9 @@
       "pubDate": "2026-12-29 09:00"
     },
     {
-      "title": "‘건물주’ 서장훈도 감탄… 건물 24채 ‘햄버거 백만장자’",
-      "link": "https://sports.khan.co.kr/article/202612290832013?pt=nv",
-      "pubDate": "2026-12-29 08:33"
-    },
-    {
-      "title": "서장훈의 이웃집 백만장자, 건물 24채 '햄버거 부자' 등장",
-      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16312437",
-      "pubDate": "2026-12-29 08:14"
-    },
-    {
-      "title": "이웃집 백만장자, 햄버거 부자 송두학",
-      "link": "https://www.bntnews.co.kr/article/view/bnt202612290049",
-      "pubDate": "2026-12-29 08:08"
-    },
-    {
       "title": "올해 용달차 가장 많이 향한 곳은 강남 삼성1동…2위도 강남 역삼1동",
       "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104024",
       "pubDate": "2026-12-29 07:56"
-    },
-    {
-      "title": "용달차가 그린 도시 상권 지도 1위는 코엑스 품은 삼성1동",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=762536",
-      "pubDate": "2026-12-29 07:20"
-    },
-    {
-      "title": "2027년 새해, 경기도 생활정책 이렇게 달라진다!",
-      "link": "http://www.joygm.com/news/articleView.html?idxno=215711",
-      "pubDate": "2026-12-29 01:22"
-    },
-    {
-      "title": "[부동산라운지-12월3주]서울 아파트값 하락폭 확대…송파·강남 중심 약...",
-      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365230",
-      "pubDate": "2026-12-28 22:30"
-    },
-    {
-      "title": "“오염 토양, 공동 조사하라”… 고덕지구 주민 직접 나섰다",
-      "link": "https://www.kyeongin.com/article/1777786",
-      "pubDate": "2026-12-28 19:42"
-    },
-    {
-      "title": "[사설] 철도 지하화에 들뜬 지자체들",
-      "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045378",
-      "pubDate": "2026-12-28 19:06"
-    },
-    {
-      "title": "AI 투자 이어지는 내년 산업별 기상도는?…반도체 '맑음', 화학 '흐림'",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=762518",
-      "pubDate": "2026-12-28 18:56"
-    },
-    {
-      "title": "경기도의 2027년 변화…주거 불안부터 돌봄 공백까지",
-      "link": "https://www.sentv.co.kr/article/view/sentv202612280157",
-      "pubDate": "2026-12-28 18:54"
-    },
-    {
-      "title": "평택시, 건축공사 안전·품질관리 강화… 부실시공 예방",
-      "link": "https://www.globalepic.co.kr/view.php?ud=2026122814264973375f69d33b22_29",
-      "pubDate": "2026-12-28 18:38"
-    },
-    {
-      "title": "용인특례시, 올해의 뉴스 1위 '철도망 확충'···\"시민이 체감하는 변화...",
-      "link": "https://www.kmaeil.com/news/articleView.html?idxno=663611",
-      "pubDate": "2026-12-28 17:24"
-    },
-    {
-      "title": "[2026결산-철강] 내수·수출 반등에도 웃지 못한 철강업계",
-      "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=426058",
-      "pubDate": "2026-12-28 17:14"
-    },
-    {
-      "title": "[2026 건설 결산②] 일감도 수장도 바뀌었다…첨단산업 중심 재편",
-      "link": "https://www.newspost.kr/news/articleView.html?idxno=228798",
-      "pubDate": "2026-12-28 17:06"
-    },
-    {
-      "title": "[포커스-'기형적 도시' 위기 고덕국제신도시①] 힐스테이트 분양 연속 ...",
-      "link": "http://www.srtimes.kr/news/articleView.html?idxno=221444",
-      "pubDate": "2026-12-28 17:02"
-    },
-    {
-      "title": "용인 시민 선정 10대 뉴스 1위 \"3개 주요 철도망 신규사업 포함\"",
-      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010010703",
-      "pubDate": "2026-12-28 17:00"
-    },
-    {
-      "title": "장동혁, 조희대 탄핵 반대 194㎞ 도보행진 완주...\"대한민국 덮을 거대한...",
-      "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=412149",
-      "pubDate": "2026-12-28 16:58"
     }
   ]
 }
